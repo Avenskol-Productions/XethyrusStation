@@ -1,0 +1,21 @@
+#ifndef MODPACK_SPECIES_TAJARAN
+#define MODPACK_SPECIES_TAJARAN
+// BEGIN_INCLUDE
+#include "_tajaran.dm"
+#include "datum\accessory.dm"
+#include "datum\blood.dm"
+#include "datum\culture.dm"
+#include "datum\emotes.dm"
+#include "datum\language.dm"
+#include "datum\species.dm"
+#include "datum\species_bodytypes.dm"
+#include "machinery\suit_cycler.dm"
+// END_INCLUDE
+#endif
+// BEGIN_INTERNALS
+// END_INTERNALS
+// BEGIN_FILE_DIR
+#define FILE_DIR .
+// END_FILE_DIR
+// BEGIN_PREFERENCES
+// END_PREFERENCES
