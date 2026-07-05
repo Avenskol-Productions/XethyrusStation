@@ -14,6 +14,8 @@
 	r_pocket = /obj/item/handcuffs
 	id_type = /obj/item/card/id/ministation/security
 	pda_type = /obj/item/modular_computer/pda/security
+	suit = /obj/item/clothing/suit/jacket/redcoat/officiated
+	yinglet_suit_officiated = TRUE
 
 /decl/outfit/job/ministation/security/head
 	glasses = /obj/item/clothing/glasses/sunglasses/sechud
@@ -27,6 +29,7 @@
 	r_pocket = /obj/item/handcuffs
 	id_type = /obj/item/card/id/ministation/security
 	pda_type = /obj/item/modular_computer/pda/security
+	suit = /obj/item/clothing/suit/jacket/redcoat/officer
 
 /decl/outfit/job/ministation/security/Initialize()
 	. = ..()
@@ -58,6 +61,7 @@
 	pda_type = /obj/item/modular_computer/pda/forensics
 	backpack_contents = list(/obj/item/box/evidence = 1)
 	gloves = /obj/item/clothing/gloves/thick
+	yinglet_suit_officiated = TRUE
 
 /decl/outfit/job/ministation/detective/Initialize()
 	. = ..()

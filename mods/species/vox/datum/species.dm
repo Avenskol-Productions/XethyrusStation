@@ -20,9 +20,8 @@
 	transfusion_fail_reagent = /decl/material/gas/ammonia
 
 /decl/species/vox
-	uid = "species_vox"
-	name = "Vox"
-	name_plural = "Vox"
+	name = SPECIES_VOX
+	name_plural = SPECIES_VOX
 	base_external_prosthetics_model = /decl/bodytype/prosthetic/vox/crap
 
 	default_emotes = list(
@@ -31,6 +30,14 @@
 
 	inherent_verbs = list(
 		/mob/living/human/proc/toggle_vox_pressure_seal
+	)
+
+	unarmed_attacks = list(
+		/decl/natural_attack/stomp,
+		/decl/natural_attack/kick,
+		/decl/natural_attack/claws/strong/gloves,
+		/decl/natural_attack/punch,
+		/decl/natural_attack/bite/strong
 	)
 
 	rarity_value = 4
@@ -59,7 +66,7 @@
 	speech_sounds = list('sound/voice/shriek1.ogg')
 	speech_chance = 20
 
-	preview_outfit = /decl/outfit/vox/raider
+	preview_outfit = /decl/outfit/vox_raider
 
 	gluttonous = GLUT_TINY|GLUT_ITEM_NORMAL
 	stomach_capacity = 12
@@ -67,8 +74,6 @@
 	breath_type = /decl/material/gas/nitrogen
 	poison_types = list(/decl/material/gas/oxygen = TRUE)
 	shock_vulnerability = 0.2
-
-	spawn_flags = SPECIES_CAN_JOIN | SPECIES_IS_WHITELISTED
 
 	blood_types = list(/decl/blood_type/vox)
 	flesh_color = "#808d11"
@@ -79,7 +84,7 @@
 	available_pronouns = list(
 		/decl/pronouns/neuter,
 		/decl/pronouns/neuter/person,
-		/decl/pronouns/pseudoplural,
+		/decl/pronouns,
 		/decl/pronouns/male,
 		/decl/pronouns/female
 	)
@@ -91,9 +96,6 @@
 	)
 
 	available_background_info = list(
-		/decl/background_category/citizenship = list(
-			/decl/background_detail/citizenship/other
-		),
 		/decl/background_category/heritage =   list(
 			/decl/background_detail/heritage/vox,
 			/decl/background_detail/heritage/vox/salvager,
@@ -129,19 +131,19 @@
 		/decl/emote/exertion/synthetic/creak
 	)
 
-/decl/species/vox/equip_survival_gear(mob/living/wearer, box_type = /obj/item/box/survival)
-	wearer.equip_to_slot_or_del(new /obj/item/clothing/mask/gas/vox(wearer), slot_wear_mask_str)
-	var/obj/item/backpack/backpack = wearer.get_equipped_item(slot_back_str)
+/decl/species/vox/equip_survival_gear(var/mob/living/human/H)
+	H.equip_to_slot_or_del(new /obj/item/clothing/mask/gas/vox(H), slot_wear_mask_str)
+	var/obj/item/backpack/backpack = H.get_equipped_item(slot_back_str)
 	if(istype(backpack))
-		wearer.equip_to_slot_or_del(new /obj/item/box/vox(backpack), slot_in_backpack_str)
-		var/obj/item/tank/nitrogen/tank = new(wearer)
-		wearer.equip_to_slot_or_del(tank, BP_R_HAND)
+		H.equip_to_slot_or_del(new /obj/item/box/vox(backpack), slot_in_backpack_str)
+		var/obj/item/tank/nitrogen/tank = new(H)
+		H.equip_to_slot_or_del(tank, BP_R_HAND)
 		if(tank)
-			wearer.set_internals(tank)
+			H.set_internals(tank)
 	else
-		wearer.equip_to_slot_or_del(new /obj/item/tank/nitrogen(wearer), slot_back_str)
-		wearer.equip_to_slot_or_del(new /obj/item/box/vox(wearer), BP_R_HAND)
-		wearer.set_internals(backpack)
+		H.equip_to_slot_or_del(new /obj/item/tank/nitrogen(H), slot_back_str)
+		H.equip_to_slot_or_del(new /obj/item/box/vox(H), BP_R_HAND)
+		H.set_internals(backpack)
 
 // Ideally this would all be on bodytype, but pressure is handled per-mob currently.
 var/global/list/vox_current_pressure_toggle = list()
@@ -155,7 +157,7 @@ var/global/list/vox_current_pressure_toggle = list()
 
 /decl/species/vox/handle_death(var/mob/living/human/H)
 	..()
-	var/obj/item/organ/internal/voxstack/stack = H.get_organ(BP_VOXSTACK, /obj/item/organ/internal/voxstack)
+	var/obj/item/organ/internal/voxstack/stack = H.get_organ(BP_STACK, /obj/item/organ/internal/voxstack)
 	if (stack)
 		stack.do_backup()
 

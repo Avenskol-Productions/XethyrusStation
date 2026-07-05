@@ -317,7 +317,7 @@
 /turf/floor/tiled/techfloor,
 /area/map_template/colony/command)
 "aW" = (
-/obj/structure/chair/comfy/brown{
+/obj/structure/bed/chair/comfy/brown{
 	dir = 1
 	},
 /obj/effect/floor_decal/techfloor{
@@ -455,7 +455,7 @@
 /area/map_template/colony/command)
 "bl" = (
 /obj/structure/curtain/black,
-/turf/floor/laminate,
+/turf/floor/wood,
 /area/map_template/colony/command)
 "bm" = (
 /obj/machinery/door/firedoor,
@@ -662,7 +662,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 4
 	},
-/obj/machinery/apc{
+/obj/machinery/power/apc{
 	locked = 0;
 	name = "south bump";
 	pixel_y = -28
@@ -686,7 +686,7 @@
 /obj/machinery/atmospherics/unary/vent_scrubber/on{
 	dir = 1
 	},
-/obj/machinery/apc{
+/obj/machinery/power/apc{
 	locked = 0;
 	name = "south bump";
 	pixel_y = -28
@@ -849,7 +849,7 @@
 /turf/floor/reinforced/oxygen,
 /area/map_template/colony/atmospherics)
 "bX" = (
-/obj/structure/chair{
+/obj/structure/bed/chair{
 	dir = 4
 	},
 /obj/effect/floor_decal/corner/red{
@@ -1466,7 +1466,7 @@
 /area/map_template/colony)
 "ds" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
-/turf/floor/laminate/walnut,
+/turf/floor/wood/walnut,
 /area/map_template/colony/dorms)
 "dt" = (
 /obj/machinery/atmospherics/pipe/manifold/hidden/scrubbers{
@@ -1559,7 +1559,7 @@
 /obj/item/clothing/head/cowboy_hat,
 /obj/item/clothing/head/cowboy_hat,
 /obj/item/clothing/suit/det_trench,
-/turf/floor/laminate/walnut,
+/turf/floor/wood/walnut,
 /area/map_template/colony/dorms)
 "dE" = (
 /obj/machinery/door/firedoor,
@@ -1617,7 +1617,7 @@
 /turf/floor/tiled/techfloor,
 /area/map_template/colony)
 "dJ" = (
-/obj/machinery/atmospherics/unary/temperature/freezer{
+/obj/machinery/atmospherics/unary/freezer{
 	icon_state = "freezer"
 	},
 /obj/effect/floor_decal/industrial/outline/yellow,
@@ -1635,7 +1635,7 @@
 /area/map_template/colony/surgery)
 "dM" = (
 /obj/structure/curtain/black,
-/turf/floor/laminate,
+/turf/floor/wood,
 /area/map_template/colony/dorms)
 "dN" = (
 /obj/structure/table/steel_reinforced,
@@ -1809,7 +1809,7 @@
 /obj/machinery/atmospherics/pipe/manifold/hidden/supply{
 	dir = 8
 	},
-/turf/floor/laminate/walnut,
+/turf/floor/wood/walnut,
 /area/map_template/colony/dorms)
 "ee" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
@@ -1862,7 +1862,7 @@
 /area/map_template/colony/engineering)
 "ej" = (
 /obj/structure/table/steel_reinforced,
-/obj/machinery/apc{
+/obj/machinery/power/apc{
 	locked = 0;
 	name = "south bump";
 	pixel_y = -28
@@ -1947,7 +1947,7 @@
 	dir = 8;
 	icon_state = "bulb1"
 	},
-/turf/floor/laminate/walnut,
+/turf/floor/wood/walnut,
 /area/map_template/colony/dorms)
 "er" = (
 /obj/machinery/atmospherics/pipe/simple/visible,
@@ -2076,6 +2076,7 @@
 "eD" = (
 /obj/structure/catwalk,
 /obj/effect/decal/cleanable/dirt/visible,
+/obj/effect/decal/cleanable/dirt/visible,
 /turf/floor/concrete,
 /area/map_template/colony/command)
 "eE" = (
@@ -2182,7 +2183,7 @@
 /turf/floor/lino,
 /area/map_template/colony/messhall)
 "eO" = (
-/obj/machinery/apc{
+/obj/machinery/power/apc{
 	locked = 0;
 	name = "south bump";
 	pixel_y = -28
@@ -2219,7 +2220,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 4
 	},
-/obj/machinery/apc{
+/obj/machinery/power/apc{
 	locked = 0;
 	name = "south bump";
 	pixel_y = -28
@@ -2227,7 +2228,7 @@
 /obj/structure/cable{
 	icon_state = "0-4"
 	},
-/turf/floor/laminate/walnut,
+/turf/floor/wood/walnut,
 /area/map_template/colony/dorms)
 "eR" = (
 /obj/machinery/atmospherics/unary/vent_scrubber/on{
@@ -2255,7 +2256,7 @@
 /obj/structure/cable{
 	icon_state = "4-8"
 	},
-/turf/floor/laminate/walnut,
+/turf/floor/wood/walnut,
 /area/map_template/colony/dorms)
 "eU" = (
 /obj/machinery/atmospherics/pipe/manifold/visible{
@@ -2342,6 +2343,7 @@
 "eZ" = (
 /obj/structure/catwalk,
 /obj/effect/decal/cleanable/dirt/visible,
+/obj/effect/decal/cleanable/dirt/visible,
 /turf/floor/concrete,
 /area/template_noop)
 "fa" = (
@@ -2375,7 +2377,7 @@
 /turf/floor/tiled/techfloor/grid,
 /area/map_template/colony/engineering)
 "fe" = (
-/obj/structure/table/wood/reinforced,
+/obj/structure/table/woodentable_reinforced,
 /obj/structure/flora/pottedplant/smallcactus{
 	pixel_y = 12
 	},
@@ -2385,7 +2387,7 @@
 /obj/item/chems/condiment/small/peppermill,
 /obj/item/chems/condiment/small/saltshaker,
 /obj/item/chems/condiment/small/sugar,
-/turf/floor/laminate/walnut,
+/turf/floor/wood/walnut,
 /area/map_template/colony/messhall)
 "ff" = (
 /obj/machinery/atmospherics/portables_connector{
@@ -2420,7 +2422,7 @@
 	dir = 8;
 	icon_state = "bulb1"
 	},
-/turf/floor/laminate/walnut,
+/turf/floor/wood/walnut,
 /area/map_template/colony/dorms)
 "fk" = (
 /obj/machinery/alarm{
@@ -2435,7 +2437,7 @@
 /obj/effect/floor_decal/spline/fancy/wood{
 	dir = 9
 	},
-/turf/floor/laminate/walnut,
+/turf/floor/wood/walnut,
 /area/map_template/colony/messhall)
 "fl" = (
 /obj/machinery/meter,
@@ -2466,16 +2468,16 @@
 /turf/floor/tiled/techfloor,
 /area/map_template/colony/atmospherics)
 "fn" = (
-/obj/structure/chair/comfy/brown{
+/obj/structure/bed/chair/comfy/brown{
 	dir = 4
 	},
 /obj/effect/floor_decal/spline/fancy/wood{
 	dir = 1
 	},
-/turf/floor/laminate/walnut,
+/turf/floor/wood/walnut,
 /area/map_template/colony/messhall)
 "fo" = (
-/obj/structure/chair/comfy/brown{
+/obj/structure/bed/chair/comfy/brown{
 	dir = 4
 	},
 /obj/structure/sign/double/maltesefalcon/right{
@@ -2484,7 +2486,7 @@
 /obj/effect/floor_decal/spline/fancy/wood{
 	dir = 1
 	},
-/turf/floor/laminate/walnut,
+/turf/floor/wood/walnut,
 /area/map_template/colony/messhall)
 "fp" = (
 /obj/structure/cable{
@@ -2546,7 +2548,7 @@
 /turf/floor/tiled/techfloor,
 /area/map_template/colony/atmospherics)
 "fu" = (
-/obj/structure/chair/comfy/brown{
+/obj/structure/bed/chair/comfy/brown{
 	dir = 8
 	},
 /obj/structure/sign/double/maltesefalcon/left{
@@ -2555,7 +2557,7 @@
 /obj/effect/floor_decal/spline/fancy/wood{
 	dir = 1
 	},
-/turf/floor/laminate/walnut,
+/turf/floor/wood/walnut,
 /area/map_template/colony/messhall)
 "fv" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
@@ -2699,10 +2701,10 @@
 /obj/effect/floor_decal/spline/fancy/wood{
 	dir = 4
 	},
-/turf/floor/laminate/walnut,
+/turf/floor/wood/walnut,
 /area/map_template/colony/messhall)
 "fI" = (
-/obj/structure/table/wood/reinforced,
+/obj/structure/table/woodentable_reinforced,
 /obj/item/box/fancy/donut,
 /obj/effect/floor_decal/spline/fancy/wood{
 	dir = 1
@@ -2710,7 +2712,7 @@
 /obj/item/chems/condiment/small/peppermill,
 /obj/item/chems/condiment/small/saltshaker,
 /obj/item/chems/condiment/small/sugar,
-/turf/floor/laminate/walnut,
+/turf/floor/wood/walnut,
 /area/map_template/colony/messhall)
 "fJ" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
@@ -2723,7 +2725,7 @@
 /area/map_template/colony/messhall)
 "fK" = (
 /obj/machinery/atmospherics/unary/vent_scrubber/on,
-/obj/structure/chair/comfy/brown{
+/obj/structure/bed/chair/comfy/brown{
 	dir = 8
 	},
 /obj/machinery/light{
@@ -2732,7 +2734,7 @@
 /obj/effect/floor_decal/spline/fancy/wood{
 	dir = 5
 	},
-/turf/floor/laminate/walnut,
+/turf/floor/wood/walnut,
 /area/map_template/colony/messhall)
 "fL" = (
 /obj/machinery/door/firedoor,
@@ -2971,7 +2973,7 @@
 	dir = 8
 	},
 /obj/item/chems/drinks/pitcher,
-/turf/floor/laminate/walnut,
+/turf/floor/wood/walnut,
 /area/map_template/colony/messhall)
 "gc" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
@@ -3032,7 +3034,7 @@
 /obj/effect/floor_decal/techfloor{
 	dir = 10
 	},
-/obj/machinery/apc{
+/obj/machinery/power/apc{
 	locked = 0;
 	name = "south bump";
 	pixel_y = -28
@@ -3271,7 +3273,7 @@
 /obj/effect/floor_decal/spline/fancy/wood{
 	dir = 4
 	},
-/turf/floor/laminate/walnut,
+/turf/floor/wood/walnut,
 /area/map_template/colony/messhall)
 "gB" = (
 /obj/effect/floor_decal/techfloor{
@@ -3347,7 +3349,7 @@
 /obj/effect/floor_decal/spline/fancy/wood{
 	dir = 8
 	},
-/turf/floor/laminate/walnut,
+/turf/floor/wood/walnut,
 /area/map_template/colony/messhall)
 "gJ" = (
 /obj/machinery/atmospherics/unary/vent_pump/on{
@@ -3377,7 +3379,7 @@
 /turf/floor/lino,
 /area/map_template/colony/messhall)
 "gL" = (
-/obj/machinery/atmospherics/unary/temperature/heater{
+/obj/machinery/atmospherics/unary/heater{
 	dir = 1
 	},
 /obj/effect/floor_decal/industrial/outline/yellow,
@@ -3476,7 +3478,7 @@
 /turf/floor/tiled/techfloor,
 /area/map_template/colony/atmospherics)
 "gY" = (
-/obj/machinery/apc{
+/obj/machinery/power/apc{
 	locked = 0;
 	name = "south bump";
 	pixel_y = -28
@@ -3485,7 +3487,7 @@
 	icon_state = "0-8"
 	},
 /obj/effect/floor_decal/spline/fancy/wood,
-/turf/floor/laminate/walnut,
+/turf/floor/wood/walnut,
 /area/map_template/colony/messhall)
 "gZ" = (
 /obj/machinery/atmospherics/unary/heat_exchanger{
@@ -3496,6 +3498,7 @@
 	},
 /obj/structure/window/reinforced{
 	dir = 1;
+	current_health = 1e+006
 	},
 /turf/floor/plating,
 /area/map_template/colony/atmospherics)
@@ -3505,6 +3508,7 @@
 	},
 /obj/structure/window/reinforced{
 	dir = 1;
+	current_health = 1e+006
 	},
 /obj/structure/window/reinforced{
 	dir = 4
@@ -3675,7 +3679,7 @@
 "hs" = (
 /obj/item/stool/bar/padded,
 /obj/effect/floor_decal/spline/fancy/wood,
-/turf/floor/laminate/walnut,
+/turf/floor/wood/walnut,
 /area/map_template/colony/messhall)
 "ht" = (
 /obj/effect/floor_decal/techfloor,
@@ -3696,7 +3700,7 @@
 /obj/effect/floor_decal/techfloor{
 	dir = 6
 	},
-/obj/machinery/apc{
+/obj/machinery/power/apc{
 	locked = 0;
 	name = "south bump";
 	pixel_y = -28
@@ -3726,7 +3730,7 @@
 	dir = 1;
 	pixel_y = -30
 	},
-/turf/floor/laminate/walnut,
+/turf/floor/wood/walnut,
 /area/map_template/colony/messhall)
 "hy" = (
 /obj/machinery/alarm{
@@ -3736,7 +3740,7 @@
 /obj/effect/floor_decal/spline/fancy/wood{
 	dir = 1
 	},
-/turf/floor/laminate/walnut,
+/turf/floor/wood/walnut,
 /area/map_template/colony/commons)
 "hz" = (
 /obj/machinery/vending/cola{
@@ -3746,7 +3750,7 @@
 	},
 /obj/machinery/light,
 /obj/effect/floor_decal/spline/fancy/wood,
-/turf/floor/laminate/walnut,
+/turf/floor/wood/walnut,
 /area/map_template/colony/messhall)
 "hA" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
@@ -3786,7 +3790,7 @@
 	dir = 9
 	},
 /obj/effect/floor_decal/corner/red,
-/obj/structure/chair{
+/obj/structure/bed/chair{
 	dir = 4
 	},
 /turf/floor/tiled/techfloor,
@@ -3798,7 +3802,7 @@
 	name = "hacked Getmore Chocolate Corp"
 	},
 /obj/effect/floor_decal/spline/fancy/wood,
-/turf/floor/laminate/walnut,
+/turf/floor/wood/walnut,
 /area/map_template/colony/messhall)
 "hE" = (
 /obj/machinery/vending/fitness{
@@ -3834,7 +3838,7 @@
 /area/map_template/colony/messhall)
 "hI" = (
 /obj/item/stool/bar/padded,
-/turf/floor/laminate/walnut,
+/turf/floor/wood/walnut,
 /area/map_template/colony/commons)
 "hJ" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
@@ -3851,7 +3855,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /obj/item/stool/bar/padded,
 /obj/effect/floor_decal/spline/fancy/wood,
-/turf/floor/laminate/walnut,
+/turf/floor/wood/walnut,
 /area/map_template/colony/messhall)
 "hL" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
@@ -3933,10 +3937,10 @@
 /obj/structure/casino/roulette_chart{
 	density = 1
 	},
-/turf/floor/laminate/walnut,
+/turf/floor/wood/walnut,
 /area/map_template/colony/commons)
 "hT" = (
-/obj/machinery/apc{
+/obj/machinery/power/apc{
 	locked = 0;
 	name = "south bump";
 	pixel_y = -28
@@ -3944,14 +3948,14 @@
 /obj/structure/cable,
 /obj/item/stool/bar/padded,
 /obj/effect/floor_decal/spline/fancy/wood,
-/turf/floor/laminate/walnut,
+/turf/floor/wood/walnut,
 /area/map_template/colony/commons)
 "hU" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/effect/floor_decal/spline/fancy/wood{
 	dir = 6
 	},
-/turf/floor/laminate/walnut,
+/turf/floor/wood/walnut,
 /area/map_template/colony/messhall)
 "hV" = (
 /obj/machinery/door/firedoor,
@@ -4081,7 +4085,7 @@
 	icon_state = "4-8"
 	},
 /obj/machinery/door/airlock/glass/civilian,
-/turf/floor/laminate,
+/turf/floor/wood,
 /area/map_template/colony/commons)
 "ih" = (
 /obj/machinery/door/firedoor,
@@ -4133,7 +4137,7 @@
 /obj/structure/cable{
 	icon_state = "2-8"
 	},
-/turf/floor/laminate/walnut,
+/turf/floor/wood/walnut,
 /area/map_template/colony/commons)
 "in" = (
 /obj/effect/floor_decal/techfloor{
@@ -4154,7 +4158,7 @@
 /obj/machinery/recharger/wallcharger{
 	pixel_y = 36
 	},
-/obj/structure/chair{
+/obj/structure/bed/chair{
 	dir = 8
 	},
 /turf/floor/tiled/techfloor,
@@ -4172,7 +4176,7 @@
 /area/map_template/colony/bathroom)
 "ip" = (
 /obj/effect/floor_decal/borderfloorwhite,
-/obj/machinery/apc{
+/obj/machinery/power/apc{
 	locked = 0;
 	name = "south bump";
 	pixel_y = -28
@@ -4419,7 +4423,7 @@
 	dir = 1
 	},
 /obj/effect/floor_decal/techfloor,
-/obj/machinery/apc{
+/obj/machinery/power/apc{
 	locked = 0;
 	name = "south bump";
 	pixel_y = -28
@@ -4468,14 +4472,14 @@
 "iO" = (
 /obj/structure/table/gamblingtable,
 /obj/item/ashtray/glass,
-/turf/floor/laminate/walnut,
+/turf/floor/wood/walnut,
 /area/map_template/colony/commons)
 "iP" = (
 /obj/structure/cable{
 	icon_state = "1-2"
 	},
 /obj/item/stool/bar/padded,
-/turf/floor/laminate/walnut,
+/turf/floor/wood/walnut,
 /area/map_template/colony/commons)
 "iQ" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
@@ -4498,7 +4502,7 @@
 /obj/effect/floor_decal/spline/fancy/wood{
 	dir = 9
 	},
-/turf/floor/laminate/walnut,
+/turf/floor/wood/walnut,
 /area/map_template/colony/commons)
 "iS" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
@@ -4601,14 +4605,14 @@
 /obj/effect/floor_decal/spline/fancy/wood{
 	dir = 1
 	},
-/turf/floor/laminate/walnut,
+/turf/floor/wood/walnut,
 /area/map_template/colony/commons)
 "jc" = (
 /obj/structure/sign/warning/smoking{
 	pixel_y = -28
 	},
 /obj/effect/floor_decal/spline/fancy/wood,
-/turf/floor/laminate/walnut,
+/turf/floor/wood/walnut,
 /area/map_template/colony/commons)
 "jd" = (
 /obj/machinery/atmospherics/unary/vent_scrubber/on,
@@ -4629,7 +4633,7 @@
 /obj/effect/floor_decal/spline/fancy/wood{
 	dir = 1
 	},
-/turf/floor/laminate/walnut,
+/turf/floor/wood/walnut,
 /area/map_template/colony/commons)
 "jf" = (
 /obj/machinery/atmospherics/unary/vent_scrubber/on{
@@ -4672,7 +4676,7 @@
 /area/map_template/colony/jail)
 "ji" = (
 /obj/effect/floor_decal/techfloor,
-/obj/machinery/apc{
+/obj/machinery/power/apc{
 	locked = 0;
 	name = "south bump";
 	pixel_y = -28
@@ -4695,7 +4699,7 @@
 /obj/effect/floor_decal/spline/fancy/wood{
 	dir = 5
 	},
-/turf/floor/laminate/walnut,
+/turf/floor/wood/walnut,
 /area/map_template/colony/commons)
 "jk" = (
 /obj/structure/hygiene/toilet{
@@ -4704,7 +4708,7 @@
 /obj/effect/floor_decal/corner/beige{
 	dir = 5
 	},
-/obj/effect/decal/cleanable/vomit/mapped,
+/obj/effect/decal/cleanable/vomit,
 /turf/floor/tiled/white/monotile,
 /area/map_template/colony/bathroom)
 "jl" = (
@@ -4721,7 +4725,7 @@
 	dir = 8
 	},
 /obj/effect/decal/cleanable/dirt/visible,
-/turf/floor/laminate/walnut,
+/turf/floor/wood/walnut,
 /area/map_template/colony/commons)
 "jm" = (
 /obj/effect/floor_decal/techfloor,
@@ -4793,7 +4797,7 @@
 	icon_state = "4-8"
 	},
 /obj/effect/decal/cleanable/dirt/visible,
-/turf/floor/laminate/walnut,
+/turf/floor/wood/walnut,
 /area/map_template/colony/commons)
 "jt" = (
 /obj/machinery/atmospherics/pipe/manifold/hidden/supply{
@@ -4805,7 +4809,7 @@
 /obj/effect/floor_decal/spline/fancy/wood{
 	dir = 4
 	},
-/turf/floor/laminate/walnut,
+/turf/floor/wood/walnut,
 /area/map_template/colony/commons)
 "ju" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
@@ -4813,7 +4817,7 @@
 /obj/effect/floor_decal/spline/fancy/wood{
 	dir = 8
 	},
-/turf/floor/laminate/walnut,
+/turf/floor/wood/walnut,
 /area/map_template/colony/commons)
 "jv" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
@@ -4821,7 +4825,7 @@
 /obj/effect/floor_decal/spline/fancy/wood{
 	dir = 4
 	},
-/turf/floor/laminate/walnut,
+/turf/floor/wood/walnut,
 /area/map_template/colony/commons)
 "jw" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
@@ -4861,7 +4865,7 @@
 /obj/effect/floor_decal/techfloor{
 	dir = 6
 	},
-/obj/structure/chair/comfy/brown{
+/obj/structure/bed/chair/comfy/brown{
 	dir = 8
 	},
 /obj/effect/floor_decal/corner/red{
@@ -4923,7 +4927,7 @@
 	dir = 1;
 	pixel_y = -30
 	},
-/turf/floor/laminate/walnut,
+/turf/floor/wood/walnut,
 /area/map_template/colony/commons)
 "jF" = (
 /obj/machinery/door/airlock/civilian,
@@ -4933,7 +4937,7 @@
 /obj/structure/table/gamblingtable,
 /obj/machinery/light,
 /obj/effect/floor_decal/spline/fancy/wood,
-/turf/floor/laminate/walnut,
+/turf/floor/wood/walnut,
 /area/map_template/colony/commons)
 "jH" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
@@ -5196,7 +5200,7 @@
 /obj/effect/floor_decal/spline/fancy/wood{
 	dir = 6
 	},
-/turf/floor/laminate/walnut,
+/turf/floor/wood/walnut,
 /area/map_template/colony/commons)
 "kb" = (
 /obj/effect/floor_decal/techfloor{
@@ -5208,6 +5212,7 @@
 "kc" = (
 /obj/structure/window/reinforced{
 	dir = 1;
+	current_health = 1e+006
 	},
 /obj/structure/window/reinforced{
 	dir = 4
@@ -5357,7 +5362,7 @@
 	dir = 10;
 	icon_state = "warning"
 	},
-/obj/machinery/apc{
+/obj/machinery/power/apc{
 	locked = 0;
 	name = "south bump";
 	pixel_y = -28
@@ -5382,7 +5387,7 @@
 /turf/floor/tiled/techfloor,
 /area/map_template/colony)
 "kt" = (
-/obj/machinery/atmospherics/unary/temperature/freezer{
+/obj/machinery/atmospherics/unary/freezer{
 	dir = 8
 	},
 /obj/effect/floor_decal/industrial/outline/yellow,
@@ -5555,7 +5560,7 @@
 /obj/item/clothing/webbing/drop_pouches/brown,
 /obj/item/clothing/webbing/drop_pouches/white,
 /obj/item/clothing/webbing/drop_pouches/white,
-/turf/floor/laminate/walnut,
+/turf/floor/wood/walnut,
 /area/map_template/colony/dorms)
 "kI" = (
 /obj/machinery/door/airlock/hatch,
@@ -5631,7 +5636,7 @@
 /turf/floor/lino,
 /area/map_template/colony)
 "kQ" = (
-/obj/structure/chair/comfy/brown{
+/obj/structure/bed/chair/comfy/brown{
 	dir = 4
 	},
 /turf/floor/lino,
@@ -5719,6 +5724,7 @@
 /turf/floor/concrete,
 /area/map_template/colony/mineralprocessing)
 "la" = (
+/obj/effect/decal/cleanable/dirt/visible,
 /obj/effect/decal/cleanable/dirt/visible,
 /turf/floor/concrete,
 /area/map_template/colony/mineralprocessing)
@@ -5865,7 +5871,7 @@
 /turf/floor/plating,
 /area/map_template/colony/jail)
 "lt" = (
-/obj/machinery/apc{
+/obj/machinery/power/apc{
 	locked = 0;
 	name = "south bump";
 	pixel_y = -28
@@ -5932,6 +5938,7 @@
 	dir = 8
 	},
 /obj/structure/table/steel_reinforced,
+/obj/effect/decal/cleanable/dirt/visible,
 /obj/effect/decal/cleanable/dirt/visible,
 /turf/floor/concrete,
 /area/map_template/colony/mineralprocessing)
@@ -6023,6 +6030,7 @@
 /turf/floor/tiled/white,
 /area/map_template/colony/bathroom)
 "lJ" = (
+/obj/effect/decal/cleanable/dirt/visible,
 /obj/effect/decal/cleanable/dirt/visible,
 /obj/machinery/embedded_controller/radio/airlock/airlock_controller{
 	cycle_to_external_air = 1;
@@ -6170,6 +6178,7 @@
 	dir = 1
 	},
 /obj/effect/decal/cleanable/dirt/visible,
+/obj/effect/decal/cleanable/dirt/visible,
 /turf/floor/concrete,
 /area/map_template/colony/mineralprocessing)
 "lW" = (
@@ -6230,6 +6239,7 @@
 	dir = 4
 	},
 /obj/effect/decal/cleanable/dirt/visible,
+/obj/effect/decal/cleanable/dirt/visible,
 /turf/floor/concrete,
 /area/map_template/colony/mineralprocessing)
 "ma" = (
@@ -6255,6 +6265,7 @@
 	dir = 4
 	},
 /obj/effect/decal/cleanable/dirt/visible,
+/obj/effect/decal/cleanable/dirt/visible,
 /obj/structure/closet/emcloset,
 /obj/item/clothing/head/helmet/space/emergency,
 /obj/item/clothing/suit/space/emergency,
@@ -6262,6 +6273,7 @@
 /turf/floor/concrete,
 /area/map_template/colony/mineralprocessing)
 "mb" = (
+/obj/effect/decal/cleanable/dirt/visible,
 /obj/effect/decal/cleanable/dirt/visible,
 /obj/machinery/atmospherics/pipe/manifold/hidden,
 /turf/floor/tiled/techfloor,
@@ -6326,7 +6338,7 @@
 /turf/floor/tiled/techfloor,
 /area/map_template/colony/airlock)
 "mi" = (
-/obj/structure/chair/comfy/brown{
+/obj/structure/bed/chair/comfy/brown{
 	dir = 8
 	},
 /turf/floor/tiled/techfloor/grid,
@@ -6378,6 +6390,7 @@
 /obj/structure/railing/mapped{
 	dir = 4
 	},
+/obj/effect/decal/cleanable/dirt/visible,
 /obj/effect/decal/cleanable/dirt/visible,
 /turf/floor/concrete,
 /area/map_template/colony/mineralprocessing)
@@ -6513,6 +6526,7 @@
 	name = "Hard Equipment Storage";
 	pixel_y = 28
 	},
+/obj/effect/decal/cleanable/dirt/visible,
 /obj/effect/decal/cleanable/dirt/visible,
 /turf/floor/concrete,
 /area/map_template/colony/command)
@@ -6695,14 +6709,14 @@
 /turf/floor/concrete,
 /area/map_template/colony/mineralprocessing)
 "mR" = (
-/obj/structure/chair/comfy/beige{
+/obj/structure/bed/chair/comfy/beige{
 	dir = 4
 	},
 /obj/effect/floor_decal/techfloor,
 /turf/floor/tiled/techfloor,
 /area/map_template/colony)
 "mS" = (
-/obj/structure/table/wood/reinforced,
+/obj/structure/table/woodentable_reinforced,
 /obj/effect/floor_decal/techfloor{
 	dir = 6
 	},
@@ -6854,7 +6868,7 @@
 /turf/floor/plating,
 /area/map_template/colony/hydroponics)
 "nh" = (
-/obj/machinery/apc{
+/obj/machinery/power/apc{
 	locked = 0;
 	name = "south bump";
 	pixel_y = -28
@@ -6936,7 +6950,7 @@
 /turf/floor/tiled/dark/monotile,
 /area/map_template/colony/jail)
 "np" = (
-/obj/structure/chair,
+/obj/structure/bed/chair,
 /obj/effect/floor_decal/corner/red{
 	dir = 6
 	},
@@ -6950,7 +6964,7 @@
 /turf/floor/concrete,
 /area/template_noop)
 "nr" = (
-/obj/machinery/atmospherics/unary/temperature/heater{
+/obj/machinery/atmospherics/unary/heater{
 	dir = 8
 	},
 /obj/effect/floor_decal/industrial/outline/yellow,
@@ -7061,7 +7075,7 @@
 /turf/floor/tiled/dark/monotile,
 /area/map_template/colony/jail)
 "nD" = (
-/obj/structure/chair{
+/obj/structure/bed/chair{
 	dir = 1
 	},
 /obj/effect/floor_decal/corner/red{
@@ -7198,6 +7212,8 @@
 	dir = 8
 	},
 /obj/effect/decal/cleanable/dirt/visible,
+/obj/effect/decal/cleanable/dirt/visible,
+/obj/effect/decal/cleanable/dirt/visible,
 /obj/item/radio/intercom{
 	dir = 4;
 	pixel_x = -22
@@ -7248,6 +7264,7 @@
 	icon_state = "4-8"
 	},
 /obj/machinery/light,
+/obj/effect/decal/cleanable/dirt/visible,
 /obj/effect/decal/cleanable/dirt/visible,
 /obj/machinery/atmospherics/unary/vent_pump/high_volume/external_air{
 	id_tag = "playablecolonymain_pump_out_internal";
@@ -7384,15 +7401,19 @@
 /obj/structure/railing/mapped,
 /obj/effect/floor_decal/industrial/warning/dust,
 /obj/effect/decal/cleanable/dirt/visible,
+/obj/effect/decal/cleanable/dirt/visible,
 /turf/floor/concrete,
 /area/map_template/colony/mineralprocessing)
 "og" = (
 /obj/effect/floor_decal/industrial/warning/dust,
 /obj/effect/decal/cleanable/dirt/visible,
+/obj/effect/decal/cleanable/dirt/visible,
+/obj/effect/decal/cleanable/dirt/visible,
 /turf/floor/concrete,
 /area/map_template/colony/mineralprocessing)
 "oh" = (
 /obj/effect/floor_decal/industrial/warning/dust,
+/obj/effect/decal/cleanable/dirt/visible,
 /obj/effect/decal/cleanable/dirt/visible,
 /turf/floor/concrete,
 /area/map_template/colony/mineralprocessing)
@@ -7408,13 +7429,14 @@
 /obj/item/tool/pickaxe,
 /obj/item/tool/shovel,
 /obj/item/tool/shovel,
-/obj/item/ore_satchel,
-/obj/item/ore_satchel,
+/obj/item/ore,
+/obj/item/ore,
 /obj/item/backpack/dufflebag/eng,
 /obj/item/backpack/dufflebag/eng,
 /obj/machinery/door/window/northright,
 /obj/structure/window/reinforced{
 	dir = 8;
+	current_health = 1e+006
 	},
 /obj/structure/window/reinforced{
 	dir = 4
@@ -7576,6 +7598,8 @@
 	dir = 10
 	},
 /obj/effect/decal/cleanable/dirt/visible,
+/obj/effect/decal/cleanable/dirt/visible,
+/obj/effect/decal/cleanable/dirt/visible,
 /obj/structure/catwalk,
 /turf/floor/concrete,
 /area/map_template/colony/mineralprocessing)
@@ -7587,6 +7611,8 @@
 	dir = 1
 	},
 /obj/effect/floor_decal/industrial/warning/dust,
+/obj/effect/decal/cleanable/dirt/visible,
+/obj/effect/decal/cleanable/dirt/visible,
 /obj/effect/decal/cleanable/dirt/visible,
 /obj/structure/catwalk,
 /turf/floor/concrete,
@@ -7604,6 +7630,8 @@
 /obj/effect/floor_decal/industrial/warning/dust{
 	dir = 6
 	},
+/obj/effect/decal/cleanable/dirt/visible,
+/obj/effect/decal/cleanable/dirt/visible,
 /obj/effect/decal/cleanable/dirt/visible,
 /obj/structure/catwalk,
 /turf/floor/concrete,
@@ -7666,6 +7694,8 @@
 	dir = 8
 	},
 /obj/effect/decal/cleanable/dirt/visible,
+/obj/effect/decal/cleanable/dirt/visible,
+/obj/effect/decal/cleanable/dirt/visible,
 /obj/machinery/atmospherics/pipe/manifold/hidden,
 /turf/floor/tiled/techfloor,
 /area/map_template/colony/airlock)
@@ -7680,6 +7710,7 @@
 /obj/effect/floor_decal/industrial/warning/dust{
 	dir = 4
 	},
+/obj/effect/decal/cleanable/dirt/visible,
 /obj/effect/decal/cleanable/dirt/visible,
 /obj/machinery/atmospherics/pipe/simple/hidden{
 	dir = 4
@@ -7705,6 +7736,8 @@
 	dir = 8
 	},
 /obj/effect/decal/cleanable/dirt/visible,
+/obj/effect/decal/cleanable/dirt/visible,
+/obj/effect/decal/cleanable/dirt/visible,
 /obj/machinery/atmospherics/unary/vent_pump/high_volume/external_air{
 	id_tag = "playablecolonymain_pump_out_internal";
 	power_rating = 25000
@@ -7724,12 +7757,14 @@
 /area/map_template/colony/mineralprocessing)
 "oz" = (
 /obj/effect/decal/cleanable/dirt/visible,
+/obj/effect/decal/cleanable/dirt/visible,
 /obj/effect/floor_decal/industrial/warning/dust{
 	dir = 5
 	},
 /turf/floor/concrete,
 /area/map_template/colony/mineralprocessing)
 "oA" = (
+/obj/effect/decal/cleanable/dirt/visible,
 /obj/effect/decal/cleanable/dirt/visible,
 /obj/machinery/atmospherics/pipe/manifold/hidden{
 	dir = 8
@@ -7739,12 +7774,14 @@
 /area/map_template/colony/mineralprocessing)
 "oB" = (
 /obj/effect/decal/cleanable/dirt/visible,
+/obj/effect/decal/cleanable/dirt/visible,
 /obj/effect/floor_decal/industrial/warning/dust{
 	dir = 4
 	},
 /turf/floor/concrete,
 /area/map_template/colony/mineralprocessing)
 "oC" = (
+/obj/effect/decal/cleanable/dirt/visible,
 /obj/effect/decal/cleanable/dirt/visible,
 /obj/machinery/atmospherics/pipe/simple/hidden{
 	dir = 5
@@ -7868,6 +7905,7 @@
 	dir = 8
 	},
 /obj/effect/decal/cleanable/dirt/visible,
+/obj/effect/decal/cleanable/dirt/visible,
 /turf/floor/concrete,
 /area/template_noop)
 "vt" = (
@@ -7946,7 +7984,7 @@
 	dir = 4;
 	pixel_x = -22
 	},
-/turf/floor/laminate/walnut,
+/turf/floor/wood/walnut,
 /area/map_template/colony/dorms)
 "GU" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
@@ -7964,7 +8002,7 @@
 /area/map_template/colony/airlock)
 "Hy" = (
 /obj/machinery/portable_atmospherics/hydroponics,
-/obj/machinery/apc{
+/obj/machinery/power/apc{
 	locked = 0;
 	name = "south bump";
 	pixel_y = -28
@@ -7994,6 +8032,8 @@
 /obj/structure/railing/mapped{
 	dir = 8
 	},
+/obj/effect/decal/cleanable/dirt/visible,
+/obj/effect/decal/cleanable/dirt/visible,
 /obj/effect/decal/cleanable/dirt/visible,
 /turf/floor/concrete,
 /area/template_noop)
@@ -8059,7 +8099,7 @@
 /area/map_template/colony/hydroponics)
 "Nh" = (
 /obj/structure/curtain/black,
-/turf/floor/laminate/walnut,
+/turf/floor/wood/walnut,
 /area/map_template/colony/dorms)
 "Og" = (
 /obj/machinery/portable_atmospherics/canister/oxygen,

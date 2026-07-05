@@ -150,7 +150,7 @@
 /turf/floor/tiled,
 /area/outpost/abandoned)
 "aK" = (
-/obj/structure/chair/office/dark{
+/obj/structure/bed/chair/office/dark{
 	dir = 8;
 	icon_state = "officechair_dark"
 	},
@@ -158,7 +158,7 @@
 /turf/floor/tiled/white,
 /area/outpost/abandoned)
 "aL" = (
-/obj/structure/chair/office/dark{
+/obj/structure/bed/chair/office/dark{
 	dir = 4;
 	icon_state = "officechair_dark"
 	},
@@ -332,7 +332,7 @@
 /turf/floor/tiled/white,
 /area/outpost/abandoned)
 "bs" = (
-/obj/structure/chair,
+/obj/structure/bed/chair,
 /obj/effect/floor_decal/corner/purple{
 	dir = 5
 	},
@@ -346,6 +346,7 @@
 /turf/floor/tiled/white,
 /area/outpost/abandoned)
 "bu" = (
+/obj/effect/decal/cleanable/dirt/visible,
 /obj/effect/decal/cleanable/dirt/visible,
 /obj/effect/floor_decal/corner/purple{
 	dir = 5
@@ -434,6 +435,7 @@
 	dir = 5
 	},
 /obj/effect/decal/cleanable/dirt/visible,
+/obj/effect/decal/cleanable/dirt/visible,
 /turf/floor/tiled/white,
 /area/outpost/abandoned)
 "bF" = (
@@ -458,6 +460,7 @@
 /area/outpost/abandoned)
 "bI" = (
 /obj/effect/decal/cleanable/dirt/visible,
+/obj/effect/decal/cleanable/dirt/visible,
 /obj/item/trash/cigbutt/cigarbutt,
 /turf/floor,
 /area/outpost/abandoned)
@@ -470,6 +473,7 @@
 /turf/floor/tiled/white,
 /area/outpost/abandoned)
 "bL" = (
+/obj/effect/decal/cleanable/dirt/visible,
 /obj/effect/decal/cleanable/dirt/visible,
 /turf/floor/tiled/white,
 /area/outpost/abandoned)
@@ -587,6 +591,7 @@
 	dir = 5
 	},
 /obj/effect/decal/cleanable/dirt/visible,
+/obj/effect/decal/cleanable/dirt/visible,
 /turf/floor/tiled/airless,
 /area/outpost/abandoned)
 "ce" = (
@@ -628,6 +633,7 @@
 /area/outpost/abandoned)
 "ck" = (
 /obj/effect/decal/cleanable/dirt/visible,
+/obj/effect/decal/cleanable/dirt/visible,
 /turf/floor,
 /area/outpost/abandoned)
 "cl" = (
@@ -651,43 +657,43 @@
 /obj/effect/floor_decal/spline/fancy/wood{
 	dir = 9
 	},
-/turf/floor/laminate,
+/turf/floor/wood,
 /area/outpost/abandoned)
 "cn" = (
 /obj/effect/floor_decal/spline/fancy/wood{
 	dir = 1
 	},
 /obj/effect/decal/cleanable/dirt/visible,
-/turf/floor/laminate/broken/three,
+/turf/floor/wood/broken/three,
 /area/outpost/abandoned)
 "co" = (
-/obj/structure/table/laminate,
+/obj/structure/table/woodentable,
 /obj/effect/decal/cleanable/dirt/visible,
 /obj/random/trash,
-/turf/floor/laminate,
+/turf/floor/wood,
 /area/outpost/abandoned)
 "cp" = (
-/obj/structure/table/laminate,
+/obj/structure/table/woodentable,
 /obj/item/board,
-/turf/floor/laminate,
+/turf/floor/wood,
 /area/outpost/abandoned)
 "cq" = (
-/obj/structure/table/laminate,
+/obj/structure/table/woodentable,
 /obj/random/loot,
-/turf/floor/laminate,
+/turf/floor/wood,
 /area/outpost/abandoned)
 "cr" = (
 /obj/effect/floor_decal/spline/fancy/wood{
 	dir = 1
 	},
-/turf/floor/laminate/broken/two,
+/turf/floor/wood/broken/two,
 /area/outpost/abandoned)
 "cs" = (
 /obj/effect/floor_decal/spline/fancy/wood{
 	dir = 5
 	},
 /obj/effect/decal/cleanable/dirt/visible,
-/turf/floor/laminate,
+/turf/floor/wood,
 /area/outpost/abandoned)
 "ct" = (
 /obj/machinery/door/airlock/centcom,
@@ -705,9 +711,11 @@
 "cv" = (
 /obj/effect/decal/cleanable/blood,
 /obj/effect/decal/cleanable/dirt/visible,
+/obj/effect/decal/cleanable/dirt/visible,
 /turf/floor/tiled/airless,
 /area/outpost/abandoned)
 "cw" = (
+/obj/effect/decal/cleanable/dirt/visible,
 /obj/effect/decal/cleanable/dirt/visible,
 /turf/floor/tiled/airless,
 /area/outpost/abandoned)
@@ -730,43 +738,47 @@
 	dir = 8
 	},
 /obj/effect/decal/cleanable/dirt/visible,
-/turf/floor/laminate,
+/obj/effect/decal/cleanable/dirt/visible,
+/turf/floor/wood,
 /area/outpost/abandoned)
 "cI" = (
 /obj/effect/decal/cleanable/dirt/visible,
-/turf/floor/laminate,
+/obj/effect/decal/cleanable/dirt/visible,
+/turf/floor/wood,
 /area/outpost/abandoned)
 "cJ" = (
 /obj/effect/decal/cleanable/dirt/visible,
-/turf/floor/laminate/broken/four,
+/obj/effect/decal/cleanable/dirt/visible,
+/turf/floor/wood/broken/four,
 /area/outpost/abandoned)
 "cK" = (
 /obj/effect/floor_decal/plaque,
 /obj/effect/decal/cleanable/dirt/visible,
-/turf/floor/laminate,
+/obj/effect/decal/cleanable/dirt/visible,
+/turf/floor/wood,
 /area/outpost/abandoned)
 "cL" = (
 /obj/effect/decal/cleanable/dirt/visible,
 /obj/random/trash,
-/turf/floor/laminate/broken,
+/turf/floor/wood/broken,
 /area/outpost/abandoned)
 "cM" = (
 /obj/effect/floor_decal/spline/fancy/wood{
 	dir = 4
 	},
-/turf/floor/laminate,
+/turf/floor/wood,
 /area/outpost/abandoned)
 "cN" = (
 /obj/structure/filing_cabinet/tall,
 /turf/floor/carpet/blue,
 /area/outpost/abandoned)
 "cO" = (
-/obj/structure/table/laminate,
+/obj/structure/table/woodentable,
 /obj/random/loot,
 /turf/floor/carpet/blue,
 /area/outpost/abandoned)
 "cP" = (
-/obj/structure/chair,
+/obj/structure/bed/chair,
 /obj/machinery/light/small{
 	dir = 1
 	},
@@ -796,6 +808,7 @@
 /obj/effect/floor_decal/corner/paleblue{
 	dir = 10
 	},
+/obj/effect/decal/cleanable/dirt/visible,
 /obj/effect/decal/cleanable/dirt/visible,
 /turf/floor/tiled/airless,
 /area/outpost/abandoned)
@@ -894,9 +907,11 @@
 /area/outpost/abandoned)
 "di" = (
 /obj/effect/decal/cleanable/dirt/visible,
+/obj/effect/decal/cleanable/dirt/visible,
 /turf/floor/carpet/broken,
 /area/outpost/abandoned)
 "dj" = (
+/obj/effect/decal/cleanable/dirt/visible,
 /obj/effect/decal/cleanable/dirt/visible,
 /turf/floor/carpet,
 /area/outpost/abandoned)
@@ -960,13 +975,13 @@
 /obj/effect/floor_decal/spline/fancy/wood{
 	dir = 10
 	},
-/obj/structure/table/laminate,
+/obj/structure/table/woodentable,
 /obj/random/loot,
 /turf/floor/carpet,
 /area/outpost/abandoned)
 "dx" = (
 /obj/effect/floor_decal/spline/fancy/wood,
-/obj/structure/table/laminate,
+/obj/structure/table/woodentable,
 /turf/floor/carpet,
 /area/outpost/abandoned)
 "dy" = (
@@ -979,7 +994,7 @@
 /area/outpost/abandoned)
 "dz" = (
 /obj/effect/floor_decal/spline/fancy/wood,
-/obj/structure/table/laminate,
+/obj/structure/table/woodentable,
 /obj/random/loot,
 /turf/floor/carpet/broken,
 /area/outpost/abandoned)
@@ -987,7 +1002,7 @@
 /obj/effect/floor_decal/spline/fancy/wood{
 	dir = 6
 	},
-/obj/structure/table/laminate,
+/obj/structure/table/woodentable,
 /turf/floor/carpet,
 /area/outpost/abandoned)
 "dC" = (
@@ -1046,12 +1061,12 @@
 /area/outpost/abandoned)
 "dK" = (
 /obj/abstract/landmark/mapped_fluid/fuel,
-/obj/structure/chair,
+/obj/structure/bed/chair,
 /turf/floor/tiled/airless,
 /area/outpost/abandoned)
 "dL" = (
 /obj/abstract/landmark/mapped_fluid/fuel,
-/obj/structure/chair,
+/obj/structure/bed/chair,
 /obj/machinery/light/small/emergency{
 	dir = 1;
 	icon_state = "bulb1"
@@ -1059,7 +1074,7 @@
 /turf/floor/tiled/airless,
 /area/outpost/abandoned)
 "dM" = (
-/obj/structure/chair,
+/obj/structure/bed/chair,
 /turf/floor/tiled/airless,
 /area/outpost/abandoned)
 "dN" = (
@@ -1085,7 +1100,7 @@
 /turf/wall/titanium,
 /area/outpost/abandoned)
 "dR" = (
-/obj/structure/table/laminate{
+/obj/structure/table/woodentable{
 	icon_state = "solid_flip0"
 	},
 /turf/floor/carpet/blue,
@@ -1110,6 +1125,7 @@
 /turf/floor/tiled/white/airless,
 /area/outpost/abandoned)
 "dV" = (
+/obj/effect/decal/cleanable/dirt/visible,
 /obj/effect/decal/cleanable/dirt/visible,
 /turf/floor/plating/broken,
 /area/outpost/abandoned)
@@ -1233,6 +1249,8 @@
 /area/outpost/abandoned)
 "es" = (
 /obj/effect/decal/cleanable/dirt/visible,
+/obj/effect/decal/cleanable/dirt/visible,
+/obj/effect/decal/cleanable/dirt/visible,
 /turf/floor/tiled/white/airless,
 /area/outpost/abandoned)
 "et" = (
@@ -1243,10 +1261,13 @@
 	},
 /obj/item/shard,
 /obj/effect/decal/cleanable/dirt/visible,
+/obj/effect/decal/cleanable/dirt/visible,
+/obj/effect/decal/cleanable/dirt/visible,
 /turf/floor/tiled/white/airless,
 /area/outpost/abandoned)
 "eu" = (
 /obj/abstract/landmark/mapped_fluid/fuel,
+/obj/effect/decal/cleanable/dirt/visible,
 /obj/effect/decal/cleanable/dirt/visible,
 /mob/living/bot/medbot,
 /turf/floor/tiled/white/airless,
@@ -1272,6 +1293,8 @@
 /turf/floor/plating/broken/one,
 /area/outpost/abandoned)
 "eA" = (
+/obj/effect/decal/cleanable/dirt/visible,
+/obj/effect/decal/cleanable/dirt/visible,
 /obj/effect/decal/cleanable/dirt/visible,
 /obj/effect/gibspawner/human,
 /turf/floor/tiled/airless,
@@ -1326,12 +1349,14 @@
 	icon_state = "shardsmall"
 	},
 /obj/effect/decal/cleanable/dirt/visible,
+/obj/effect/decal/cleanable/dirt/visible,
 /turf/floor/tiled/dark,
 /area/outpost/abandoned)
 "eK" = (
 /obj/item/shard{
 	icon_state = "piecesmall"
 	},
+/obj/effect/decal/cleanable/dirt/visible,
 /obj/effect/decal/cleanable/dirt/visible,
 /turf/floor/tiled/dark,
 /area/outpost/abandoned)
@@ -1406,6 +1431,7 @@
 /area/outpost/abandoned)
 "eW" = (
 /obj/effect/decal/cleanable/dirt/visible,
+/obj/effect/decal/cleanable/dirt/visible,
 /obj/abstract/landmark/mapped_fluid/fuel,
 /obj/machinery/atmospherics/pipe/simple/hidden/green{
 	dir = 4
@@ -1414,6 +1440,8 @@
 /area/outpost/abandoned)
 "eX" = (
 /obj/effect/decal/cleanable/dirt/visible,
+/obj/effect/decal/cleanable/dirt/visible,
+/obj/effect/decal/cleanable/dirt/visible,
 /obj/effect/decal/cleanable/generic,
 /obj/machinery/atmospherics/pipe/simple/hidden/green{
 	dir = 4
@@ -1421,6 +1449,7 @@
 /turf/floor/tiled/airless,
 /area/outpost/abandoned)
 "eY" = (
+/obj/effect/decal/cleanable/dirt/visible,
 /obj/effect/decal/cleanable/dirt/visible,
 /obj/item/wrench,
 /obj/machinery/atmospherics/pipe/simple/hidden/green{
@@ -1479,6 +1508,7 @@
 /area/outpost/abandoned)
 "fh" = (
 /obj/effect/decal/cleanable/dirt/visible,
+/obj/effect/decal/cleanable/dirt/visible,
 /turf/floor/tiled/dark,
 /area/outpost/abandoned)
 "fi" = (
@@ -1510,6 +1540,7 @@
 "fo" = (
 /obj/random/medical,
 /obj/effect/decal/cleanable/dirt/visible,
+/obj/effect/decal/cleanable/dirt/visible,
 /turf/floor/tiled/white/airless,
 /area/outpost/abandoned)
 "fq" = (
@@ -1530,7 +1561,7 @@
 /area/outpost/abandoned)
 "fs" = (
 /obj/effect/decal/cleanable/dirt/visible,
-/obj/effect/decal/cleanable/vomit/mapped,
+/obj/effect/decal/cleanable/vomit,
 /turf/floor/tiled/airless,
 /area/outpost/abandoned)
 "ft" = (
@@ -1554,6 +1585,7 @@
 /turf/floor/plating/broken/one,
 /area/outpost/abandoned)
 "fx" = (
+/obj/effect/decal/cleanable/dirt/visible,
 /obj/effect/decal/cleanable/dirt/visible,
 /obj/item/ammo_magazine/pistol/small,
 /turf/floor/tiled/airless,
@@ -1607,6 +1639,7 @@
 	dir = 10
 	},
 /obj/effect/decal/cleanable/dirt/visible,
+/obj/effect/decal/cleanable/dirt/visible,
 /turf/floor/tiled/white/airless,
 /area/outpost/abandoned)
 "fG" = (
@@ -1614,6 +1647,7 @@
 /obj/effect/floor_decal/corner/paleblue{
 	dir = 10
 	},
+/obj/effect/decal/cleanable/dirt/visible,
 /obj/effect/decal/cleanable/dirt/visible,
 /turf/floor/tiled/white/airless,
 /area/outpost/abandoned)
@@ -1656,7 +1690,7 @@
 	icon_state = "req_comp_rewired";
 	pixel_y = -32;
 	stat = 1;
-	dir = 2
+	dir = 2;
 	},
 /turf/floor/tiled/airless,
 /area/outpost/abandoned)
@@ -1666,7 +1700,7 @@
 	dir = 4;
 	icon_state = "0-2"
 	},
-/obj/machinery/apc/high/inactive{
+/obj/machinery/power/apc/high/inactive{
 	name = "south bump";
 	pixel_y = -24
 	},
@@ -1712,7 +1746,7 @@
 /turf/floor/tiled/dark,
 /area/outpost/abandoned)
 "fV" = (
-/obj/structure/chair/office/light{
+/obj/structure/bed/chair/office/light{
 	dir = 8
 	},
 /turf/floor/tiled/dark,
@@ -1746,7 +1780,7 @@
 /turf/wall/titanium,
 /area/outpost/abandoned)
 "ga" = (
-/obj/structure/chair{
+/obj/structure/bed/chair{
 	dir = 8
 	},
 /obj/effect/decal/cleanable/dirt/visible,
@@ -1862,6 +1896,7 @@
 /area/mine/explored)
 "gt" = (
 /obj/effect/decal/cleanable/dirt/visible,
+/obj/effect/decal/cleanable/dirt/visible,
 /turf/floor/barren,
 /area/mine/explored)
 "gu" = (
@@ -1961,6 +1996,7 @@
 /turf/floor/plating,
 /area/outpost/abandoned)
 "gK" = (
+/obj/effect/decal/cleanable/dirt/visible,
 /obj/effect/decal/cleanable/dirt/visible,
 /obj/structure/cable/orange{
 	icon_state = "2-8"
@@ -2090,7 +2126,7 @@
 /turf/floor/tiled/airless,
 /area/outpost/abandoned)
 "hb" = (
-/obj/structure/chair,
+/obj/structure/bed/chair,
 /obj/effect/floor_decal/industrial/warning{
 	dir = 1;
 	icon_state = "warning"
@@ -2140,7 +2176,7 @@
 /turf/floor/tiled/airless,
 /area/outpost/abandoned)
 "hk" = (
-/obj/structure/chair{
+/obj/structure/bed/chair{
 	dir = 8
 	},
 /obj/effect/floor_decal/industrial/warning{
@@ -2154,7 +2190,7 @@
 /turf/floor/tiled/airless,
 /area/outpost/abandoned)
 "hm" = (
-/obj/structure/chair{
+/obj/structure/bed/chair{
 	dir = 8
 	},
 /turf/floor/tiled/airless,
@@ -2357,6 +2393,8 @@
 	},
 /obj/effect/decal/cleanable/blood,
 /obj/effect/decal/cleanable/dirt/visible,
+/obj/effect/decal/cleanable/dirt/visible,
+/obj/effect/decal/cleanable/dirt/visible,
 /obj/item/ammo_casing/pistol/magnum,
 /turf/floor/tiled/dark,
 /area/outpost/abandoned)
@@ -2390,7 +2428,10 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/red{
 	dir = 4
 	},
-/obj/effect/decal/cleanable/vomit/mapped,
+/obj/effect/decal/cleanable/vomit,
+/obj/effect/decal/cleanable/dirt/visible,
+/obj/effect/decal/cleanable/dirt/visible,
+/obj/effect/decal/cleanable/dirt/visible,
 /obj/effect/decal/cleanable/dirt/visible,
 /turf/floor,
 /area/outpost/abandoned)
@@ -2421,6 +2462,7 @@
 /turf/floor/tiled/white,
 /area/outpost/abandoned)
 "HD" = (
+/obj/effect/decal/cleanable/dirt/visible,
 /obj/effect/decal/cleanable/dirt/visible,
 /turf/floor/tiled/white/airless,
 /area/outpost/abandoned)

@@ -5,7 +5,6 @@
 	material = /decl/material/solid/gemstone/diamond
 
 /datum/map_template/ruin/space
-	abstract_type = /datum/map_template/ruin/space
 	template_categories = list(MAP_TEMPLATE_CATEGORY_SPACE)
 	prefix = "maps/random_ruins/space_ruins/"
 	cost = 1

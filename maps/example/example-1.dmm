@@ -334,7 +334,7 @@
 /turf/floor/tiled/dark/monotile,
 /area/example/first)
 "qR" = (
-/obj/machinery/debug_items/infinite_generator,
+/obj/machinery/power/debug_items/infinite_generator,
 /obj/structure/cable/yellow,
 /turf/floor,
 /area/example/first)
@@ -728,7 +728,7 @@
 /obj/structure/cable/yellow{
 	icon_state = "0-2"
 	},
-/obj/machinery/apc{
+/obj/machinery/power/apc{
 	dir = 4;
 	name = "west bump";
 	pixel_x = 24

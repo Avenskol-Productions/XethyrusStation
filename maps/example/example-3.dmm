@@ -198,7 +198,7 @@
 /turf/floor/tiled/steel_grid,
 /area/example/third)
 "GA" = (
-/obj/machinery/debug_items/infinite_generator,
+/obj/machinery/power/debug_items/infinite_generator,
 /obj/structure/cable/yellow{
 	icon_state = "0-2"
 	},
@@ -228,7 +228,7 @@
 /area/example/third)
 "MO" = (
 /obj/abstract/level_data_spawner/admin_level{
-	name = "Example Third Deck"
+	name = "Example Third Deck";
 	},
 /turf/space,
 /area/space)
@@ -260,7 +260,7 @@
 /turf/floor,
 /area/example/third)
 "QH" = (
-/obj/machinery/apc{
+/obj/machinery/power/apc{
 	dir = 1;
 	pixel_y = 21
 	},

@@ -177,7 +177,7 @@
 /turf/floor/plating,
 /area/derelict/ship)
 "aA" = (
-/obj/structure/chair{
+/obj/structure/bed/chair{
 	dir = 1
 	},
 /turf/floor/tiled,
@@ -408,7 +408,7 @@
 /turf/floor/tiled,
 /area/derelict/ship)
 "bk" = (
-/obj/structure/chair{
+/obj/structure/bed/chair{
 	dir = 8
 	},
 /turf/floor/tiled,
@@ -578,7 +578,7 @@
 /turf/floor/tiled/dark/airless,
 /area/constructionsite/bridge)
 "bT" = (
-/obj/structure/chair,
+/obj/structure/bed/chair,
 /turf/floor/tiled,
 /area/derelict/ship)
 "bU" = (
@@ -607,7 +607,7 @@
 /obj/structure/cable{
 	icon_state = "0-4"
 	},
-/obj/machinery/apc/high/inactive{
+/obj/machinery/power/apc/high/inactive{
 	dir = 8;
 	name = "west bump";
 	pixel_x = -24
@@ -910,7 +910,7 @@
 /area/constructionsite/hallway/fore)
 "dc" = (
 /obj/structure/table/marble,
-/obj/item/rollingpin,
+/obj/item/kitchen/rollingpin,
 /turf/floor/plating/airless,
 /area/constructionsite/hallway/fore)
 "de" = (
@@ -1244,7 +1244,7 @@
 /turf/floor/plating/airless/broken,
 /area/constructionsite/storage)
 "et" = (
-/obj/structure/chair/office/light{
+/obj/structure/bed/chair/office/light{
 	dir = 1
 	},
 /turf/floor/tiled/dark/airless,
@@ -1633,7 +1633,7 @@
 	dir = 8;
 	pixel_x = 24
 	},
-/obj/machinery/apc/high/inactive{
+/obj/machinery/power/apc/high/inactive{
 	name = "south bump";
 	pixel_y = -24
 	},
@@ -1870,7 +1870,7 @@
 /obj/structure/cable/blue{
 	icon_state = "0-2"
 	},
-/obj/machinery/apc/high/inactive{
+/obj/machinery/power/apc/high/inactive{
 	dir = 1;
 	name = "north bump";
 	pixel_y = 24
@@ -2423,7 +2423,7 @@
 /turf/wall,
 /area/constructionsite/medical)
 "iE" = (
-/obj/structure/sign/department/cross/blue2,
+/obj/structure/sign/department/bluecross_2,
 /turf/wall,
 /area/constructionsite/hallway/aft)
 "iF" = (
@@ -2661,7 +2661,7 @@
 /area/constructionsite/medical)
 "jp" = (
 /obj/structure/cable/blue,
-/obj/machinery/apc/high/inactive{
+/obj/machinery/power/apc/high/inactive{
 	name = "south bump";
 	pixel_y = -24
 	},

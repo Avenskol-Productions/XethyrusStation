@@ -26,7 +26,7 @@
 /obj/structure/diona_gestalt/on_update_icon()
 	..()
 	add_overlay(eyes_overlay)
-	if(LAZYLEN(nymphs))
+	if(nymphs && nymphs.len)
 		var/matrix/M = matrix()
 		M.Scale(clamp(nymphs.len * 0.1, 1, 2))
 		transform = M
@@ -40,7 +40,6 @@
 	nymphs.Cut()
 	. = ..()
 
-/obj/structure/diona_gestalt/get_examine_strings(mob/user, distance, infix, suffix)
+/obj/structure/diona_gestalt/examine(mob/user)
 	. = ..()
-	if(nymphs)
-		. += "It seems to be composed of at least [nymphs.len] nymph\s."
+	if(nymphs) to_chat(user, "It seems to be composed of at least [nymphs.len] nymph\s.")

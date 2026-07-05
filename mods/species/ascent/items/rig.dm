@@ -3,6 +3,7 @@
 	name = "alate support exosuit"
 	desc = "A powerful support exosuit with integrated power supply, weapon and atmosphere. It's closer to a mech than a rig."
 	icon = 'mods/species/ascent/icons/rig/rig.dmi'
+
 	suit_type = "support exosuit"
 	armor = list(
 		ARMOR_MELEE = ARMOR_MELEE_MAJOR,
@@ -27,7 +28,7 @@
 	gloves =     /obj/item/clothing/gloves/rig/mantid
 
 	update_visible_name = TRUE
-	_gyne_onmob_icon = 'mods/species/ascent/icons/rig/rig_gyne.dmi'
+	sprite_sheets = list(BODYTYPE_MANTID_LARGE = 'mods/species/ascent/icons/rig/rig_gyne.dmi')
 	initial_modules = list(
 		/obj/item/rig_module/vision/thermal,
 		/obj/item/rig_module/ai_container,
@@ -41,7 +42,7 @@
 		/obj/item/rig_module/maneuvering_jets
 		)
 	req_access = list(access_ascent)
-	var/mantid_caste = /decl/species/mantid::uid
+	var/mantid_caste = SPECIES_MANTID_ALATE
 
 // Renamed blade.
 /obj/item/rig_module/mounted/energy_blade/mantid
@@ -135,7 +136,7 @@
 	name = "mantid gas tank"
 	icon = 'mods/species/ascent/icons/tank.dmi'
 	distribute_pressure = ONE_ATMOSPHERE*O2STANDARD
-	gas_volume = 180
+	volume = 180
 
 /obj/item/tank/mantid/methyl_bromide
 	starting_pressure = list(/decl/material/gas/methyl_bromide = 6 ATM)
@@ -209,7 +210,7 @@
 		ARMOR_BIO = ARMOR_BIO_SHIELDED,
 		ARMOR_RAD = ARMOR_RAD_SHIELDED
 	)
-	mantid_caste = /decl/species/mantid/gyne::uid
+	mantid_caste = SPECIES_MANTID_GYNE
 	initial_modules = list(
 		/obj/item/rig_module/vision/thermal,
 		/obj/item/rig_module/ai_container,
@@ -231,7 +232,7 @@
 	if(!. || slot != slot_back_str || !mantid_caste)
 		return
 	var/decl/species/my_species = user?.get_species()
-	if(my_species?.uid != mantid_caste)
+	if(my_species?.get_root_species_name(user) != mantid_caste)
 		to_chat(user, SPAN_WARNING("Your species cannot wear \the [src]."))
 		return FALSE
 
@@ -240,7 +241,7 @@
 	desc = "More like a torpedo casing than a helmet."
 	bodytype_equip_flags = BODY_EQUIP_FLAG_GYNE | BODY_EQUIP_FLAG_ALATE
 	icon = 'mods/species/ascent/icons/rig/rig_helmet.dmi'
-	_gyne_onmob_icon = 'mods/species/ascent/icons/rig/rig_helmet_gyne.dmi'
+	sprite_sheets = list(BODYTYPE_MANTID_LARGE = 'mods/species/ascent/icons/rig/rig_helmet_gyne.dmi')
 
 /obj/item/clothing/suit/space/rig/mantid
 	desc = "It's closer to a mech than a suit."
@@ -254,30 +255,16 @@
 		/obj/item/stack/medical/resin,
 		/obj/item/chems/drinks/cans/waterbottle/ascent
 	)
-	_gyne_onmob_icon = 'mods/species/ascent/icons/rig/rig_chest_gyne.dmi'
+	sprite_sheets = list(BODYTYPE_MANTID_LARGE = 'mods/species/ascent/icons/rig/rig_chest_gyne.dmi')
 
 /obj/item/clothing/shoes/magboots/rig/mantid
 	icon = 'mods/species/ascent/icons/rig/rig_boots.dmi'
 	desc = "It's like a highly advanced forklift."
 	bodytype_equip_flags = BODY_EQUIP_FLAG_GYNE | BODY_EQUIP_FLAG_ALATE
-	_gyne_onmob_icon = 'mods/species/ascent/icons/rig/rig_boots_gyne.dmi'
+	sprite_sheets = list(BODYTYPE_MANTID_LARGE = 'mods/species/ascent/icons/rig/rig_boots_gyne.dmi')
 
 /obj/item/clothing/gloves/rig/mantid
 	icon = 'mods/species/ascent/icons/rig/rig_gloves.dmi'
 	desc = "They look like a cross between a can opener and a Swiss army knife the size of a shoebox."
 	bodytype_equip_flags = BODY_EQUIP_FLAG_GYNE | BODY_EQUIP_FLAG_ALATE
-	_gyne_onmob_icon = 'mods/species/ascent/icons/rig/rig_gloves_gyne.dmi'
-
-/obj/random/ascent_tool
-	name = "random Ascent tool"
-	icon = /obj/item/clustertool::icon
-	icon_state = /obj/item/clustertool::icon_state
-
-/obj/random/ascent_tool/spawn_choices()
-	var/static/list/spawn_choices = list(
-		/obj/item/clustertool,
-		/obj/item/weldingtool/electric/mantid,
-		/obj/item/multitool/mantid,
-		/obj/item/stack/medical/resin
-	)
-	return spawn_choices
+	sprite_sheets = list(BODYTYPE_MANTID_LARGE = 'mods/species/ascent/icons/rig/rig_gloves_gyne.dmi')

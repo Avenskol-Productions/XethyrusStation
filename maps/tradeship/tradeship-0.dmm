@@ -4,14 +4,17 @@
 /area/space)
 "ab" = (
 /obj/effect/wallframe_spawn/reinforced,
-/obj/machinery/door/blast/regular/open{
+/obj/machinery/door/blast/regular{
+	density = 0;
 	dir = 2;
+	icon_state = "pdoor0";
 	id_tag = "scraplock";
-	name = "External Blast Doors"
+	name = "External Blast Doors";
+	opacity = 0
 	},
 /obj/machinery/door/firedoor/autoset,
 /turf/floor/plating,
-/area/ship/trade/disused)
+/area/ship/trade/enclave)
 "ac" = (
 /obj/structure/cable{
 	icon_state = "4-8"
@@ -27,19 +30,22 @@
 /turf/floor,
 /area/ship/trade/undercomms)
 "ad" = (
-/obj/structure/door/oak{
-	name = "captain's quarters"
+/obj/structure/door/wood{
+	name = "matriarch's quarters"
 	},
 /obj/structure/cable{
 	icon_state = "4-8"
 	},
-/turf/floor/laminate/walnut,
-/area/ship/trade/disused)
+/turf/floor/wood/walnut,
+/area/ship/trade/enclave)
 "ae" = (
 /obj/effect/decal/cleanable/generic,
 /obj/item/stool/wood,
-/turf/floor/laminate/walnut,
-/area/ship/trade/disused)
+/obj/abstract/landmark/start{
+	name = "Enclave Patriarch"
+	},
+/turf/floor/wood/walnut,
+/area/ship/trade/enclave)
 "af" = (
 /obj/structure/disposalpipe/up,
 /obj/structure/hygiene/drain,
@@ -53,10 +59,13 @@
 /area/ship/trade/loading_bay)
 "ah" = (
 /obj/effect/wallframe_spawn/reinforced,
-/obj/machinery/door/blast/regular/open{
+/obj/machinery/door/blast/regular{
+	density = 0;
 	dir = 4;
+	icon_state = "pdoor0";
 	id_tag = "scraplock";
-	name = "External Blast Doors"
+	name = "External Blast Doors";
+	opacity = 0
 	},
 /obj/machinery/door/firedoor/autoset,
 /turf/floor/plating,
@@ -66,10 +75,13 @@
 /area/space)
 "aj" = (
 /obj/effect/wallframe_spawn/reinforced,
-/obj/machinery/door/blast/regular/open{
+/obj/machinery/door/blast/regular{
+	density = 0;
 	dir = 4;
+	icon_state = "pdoor0";
 	id_tag = "scraplock";
-	name = "External Blast Doors"
+	name = "External Blast Doors";
+	opacity = 0
 	},
 /obj/machinery/door/firedoor/autoset,
 /turf/floor/plating,
@@ -125,14 +137,14 @@
 	dir = 9
 	},
 /obj/machinery/newscaster{
-	pixel_y = -32;
+	pixel_y = -30;
 	dir = 1
 	},
 /obj/structure/cable{
 	icon_state = "1-4"
 	},
 /turf/floor/tiled,
-/area/ship/trade/disused)
+/area/ship/trade/enclave)
 "ar" = (
 /obj/structure/lattice,
 /turf/floor/plating/airless,
@@ -143,10 +155,13 @@
 /area/space)
 "at" = (
 /obj/effect/wallframe_spawn/reinforced,
-/obj/machinery/door/blast/regular/open{
+/obj/machinery/door/blast/regular{
+	density = 0;
 	dir = 4;
+	icon_state = "pdoor0";
 	id_tag = "scraplock";
-	name = "External Blast Doors"
+	name = "External Blast Doors";
+	opacity = 0
 	},
 /obj/machinery/door/firedoor/autoset,
 /turf/floor/plating,
@@ -192,7 +207,7 @@
 /obj/machinery/button/access/interior{
 	dir = 1;
 	id_tag = "lower_cargo";
-	pixel_y = -22
+	pixel_y = -18
 	},
 /turf/floor/tiled/steel_grid,
 /area/ship/trade/loading_bay)
@@ -202,8 +217,11 @@
 /obj/structure/cable{
 	icon_state = "4-8"
 	},
+/obj/abstract/landmark/start{
+	name = "Enclave Patriarch"
+	},
 /turf/floor/tiled,
-/area/ship/trade/disused)
+/area/ship/trade/enclave)
 "ay" = (
 /obj/effect/floor_decal/industrial/warning{
 	dir = 9;
@@ -228,8 +246,11 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 5
 	},
+/obj/abstract/landmark/start{
+	name = "Enclave Scout"
+	},
 /turf/floor/tiled,
-/area/ship/trade/disused)
+/area/ship/trade/enclave)
 "aA" = (
 /obj/effect/floor_decal/industrial/warning{
 	dir = 9;
@@ -447,7 +468,7 @@
 	dir = 4
 	},
 /turf/floor/tiled,
-/area/ship/trade/disused)
+/area/ship/trade/enclave)
 "aU" = (
 /obj/machinery/door/airlock/hatch/autoname/general,
 /obj/machinery/door/firedoor/autoset,
@@ -455,10 +476,13 @@
 /area/ship/trade/fore_port_underside_maint)
 "aV" = (
 /obj/effect/wallframe_spawn/reinforced,
-/obj/machinery/door/blast/regular/open{
+/obj/machinery/door/blast/regular{
+	density = 0;
 	dir = 4;
+	icon_state = "pdoor0";
 	id_tag = "scraplock";
-	name = "External Blast Doors"
+	name = "External Blast Doors";
+	opacity = 0
 	},
 /obj/structure/disposalpipe/segment{
 	dir = 4
@@ -474,30 +498,39 @@
 /area/ship/trade/livestock)
 "aX" = (
 /obj/effect/wallframe_spawn/reinforced,
-/obj/machinery/door/blast/regular/open{
+/obj/machinery/door/blast/regular{
+	density = 0;
 	dir = 2;
+	icon_state = "pdoor0";
 	id_tag = "scraplock";
-	name = "External Blast Doors"
+	name = "External Blast Doors";
+	opacity = 0
 	},
 /obj/machinery/door/firedoor/autoset,
 /turf/floor/plating,
 /area/ship/trade/loading_bay)
 "aY" = (
 /obj/effect/wallframe_spawn/reinforced,
-/obj/machinery/door/blast/regular/open{
+/obj/machinery/door/blast/regular{
+	density = 0;
 	dir = 2;
+	icon_state = "pdoor0";
 	id_tag = "scraplock";
-	name = "External Blast Doors"
+	name = "External Blast Doors";
+	opacity = 0
 	},
 /obj/machinery/door/firedoor/autoset,
 /turf/floor/plating,
 /area/ship/trade/aft_port_underside_maint)
 "aZ" = (
 /obj/effect/wallframe_spawn/reinforced,
-/obj/machinery/door/blast/regular/open{
+/obj/machinery/door/blast/regular{
+	density = 0;
 	dir = 2;
+	icon_state = "pdoor0";
 	id_tag = "scraplock";
-	name = "External Blast Doors"
+	name = "External Blast Doors";
+	opacity = 0
 	},
 /obj/machinery/door/firedoor/autoset,
 /turf/floor/plating,
@@ -542,8 +575,7 @@
 /area/ship/trade/loading_bay)
 "bd" = (
 /obj/machinery/button/access/exterior/cabled{
-	id_tag = "lower_cargo";
-	pixel_y = 24
+	id_tag = "lower_cargo"
 	},
 /obj/structure/cable{
 	icon_state = "0-4"
@@ -599,6 +631,9 @@
 	icon_state = "1-2"
 	},
 /obj/effect/decal/cleanable/dirt/visible,
+/obj/abstract/landmark/start{
+	name = "Enclave Worker"
+	},
 /turf/floor/tiled,
 /area/ship/trade/loading_bay)
 "bj" = (
@@ -613,7 +648,7 @@
 /obj/structure/table,
 /obj/item/paicard,
 /turf/floor,
-/area/ship/trade/disused)
+/area/ship/trade/enclave)
 "bl" = (
 /obj/machinery/atmospherics/unary/vent_pump/on{
 	level = 2
@@ -621,7 +656,7 @@
 /obj/effect/decal/cleanable/dirt/visible,
 /obj/item/trash/mollusc_shell/clam,
 /turf/floor,
-/area/ship/trade/disused)
+/area/ship/trade/enclave)
 "bo" = (
 /obj/machinery/atmospherics/unary/vent_pump/on{
 	dir = 8;
@@ -683,6 +718,9 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 4
 	},
+/obj/abstract/landmark/start{
+	name = "Enclave Worker"
+	},
 /turf/floor/tiled/steel_grid,
 /area/ship/trade/loading_bay)
 "bB" = (
@@ -708,11 +746,11 @@
 	icon_state = "4-8"
 	},
 /obj/machinery/light,
-/mob/living/simple_animal/passive/mouse,
+/mob/living/simple_animal/passive/mouse/snaprat,
 /turf/floor,
 /area/ship/trade/fore_port_underside_maint)
 "bD" = (
-/obj/machinery/apc{
+/obj/machinery/power/apc{
 	name = "south bump";
 	pixel_y = -22
 	},
@@ -747,7 +785,7 @@
 "bG" = (
 /obj/machinery/alarm{
 	dir = 4;
-	pixel_x = -21
+	pixel_x = -24
 	},
 /obj/effect/floor_decal/corner/beige{
 	dir = 5
@@ -767,7 +805,7 @@
 "bJ" = (
 /obj/machinery/alarm{
 	dir = 4;
-	pixel_x = -21
+	pixel_x = -24
 	},
 /obj/structure/reagent_dispensers/watertank,
 /turf/floor,
@@ -775,7 +813,7 @@
 "bK" = (
 /obj/machinery/alarm{
 	dir = 8;
-	pixel_x = 21
+	pixel_x = 24
 	},
 /obj/structure/reagent_dispensers/beerkeg,
 /obj/random/mre/sauce/crayon,
@@ -932,7 +970,7 @@
 /turf/floor,
 /area/ship/trade/aft_port_underside_maint)
 "bZ" = (
-/obj/machinery/apc{
+/obj/machinery/power/apc{
 	name = "south bump";
 	pixel_y = -22
 	},
@@ -975,6 +1013,9 @@
 	dir = 9;
 	icon_state = "warning"
 	},
+/obj/abstract/landmark/start{
+	name = "Enclave Worker"
+	},
 /turf/floor,
 /area/ship/trade/loading_bay)
 "cd" = (
@@ -991,7 +1032,7 @@
 "cX" = (
 /obj/machinery/alarm{
 	dir = 4;
-	pixel_x = -21
+	pixel_x = -24
 	},
 /obj/effect/floor_decal/corner/beige{
 	dir = 9
@@ -1005,15 +1046,15 @@
 	icon_state = "1-2"
 	},
 /turf/floor/tiled,
-/area/ship/trade/disused)
+/area/ship/trade/enclave)
 "dN" = (
 /obj/machinery/portable_atmospherics/hydroponics/soil,
 /obj/item/tool/hoe/mini,
 /turf/floor/plating/dirt,
 /area/ship/trade/aft_port_underside_maint)
 "en" = (
-/turf/floor/laminate/walnut,
-/area/ship/trade/disused)
+/turf/floor/wood/walnut,
+/area/ship/trade/enclave)
 "eu" = (
 /obj/structure/window/basic,
 /obj/structure/curtain/open/bed{
@@ -1038,16 +1079,19 @@
 /obj/structure/cable{
 	icon_state = "2-4"
 	},
-/obj/structure/loot_pile/maint/technical,
 /turf/floor,
 /area/ship/trade/fore_port_underside_maint)
+"fB" = (
+/obj/structure/yinglet_nest,
+/turf/floor/carpet/red,
+/area/ship/trade/enclave)
 "fV" = (
 /obj/item/mollusc,
 /obj/item/mollusc/barnacle,
 /obj/item/mollusc/clam,
 /obj/structure/table/gamblingtable,
 /turf/floor/carpet/red,
-/area/ship/trade/disused)
+/area/ship/trade/enclave)
 "ga" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 4
@@ -1070,21 +1114,22 @@
 /obj/machinery/light/small{
 	dir = 8
 	},
+/obj/structure/junkpile/mapped,
 /turf/floor/carpet/green,
-/area/ship/trade/disused)
+/area/ship/trade/enclave)
 "hc" = (
 /obj/item/radio,
-/obj/structure/table/laminate/walnut,
-/turf/floor/laminate/walnut,
-/area/ship/trade/disused)
+/obj/structure/table/woodentable/walnut,
+/turf/floor/wood/walnut,
+/area/ship/trade/enclave)
 "hf" = (
 /obj/structure/lattice,
 /obj/machinery/light/small,
 /obj/structure/cable{
 	icon_state = "4-8"
 	},
-/turf/floor/laminate/walnut,
-/area/ship/trade/disused)
+/turf/floor/wood/walnut,
+/area/ship/trade/enclave)
 "hg" = (
 /obj/machinery/door/airlock/hatch/autoname/general,
 /obj/machinery/door/firedoor,
@@ -1112,7 +1157,7 @@
 	dir = 4
 	},
 /turf/floor/tiled,
-/area/ship/trade/disused)
+/area/ship/trade/enclave)
 "iD" = (
 /obj/structure/closet/crate,
 /obj/item/clothing/suit/rubber,
@@ -1122,8 +1167,8 @@
 /obj/structure/cable{
 	icon_state = "2-8"
 	},
-/turf/floor/laminate/walnut,
-/area/ship/trade/disused)
+/turf/floor/wood/walnut,
+/area/ship/trade/enclave)
 "jk" = (
 /obj/item/mollusc/barnacle{
 	pixel_x = -5;
@@ -1166,8 +1211,11 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 4
 	},
+/obj/abstract/landmark/start{
+	name = "Enclave Patriarch"
+	},
 /turf/floor/tiled,
-/area/ship/trade/disused)
+/area/ship/trade/enclave)
 "ls" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 4
@@ -1183,11 +1231,12 @@
 /area/ship/trade/aft_port_underside_maint)
 "lv" = (
 /obj/effect/decal/cleanable/dirt/visible,
+/obj/structure/junkpile/mapped,
 /turf/floor/bluegrid,
 /area/ship/trade/undercomms)
 "lA" = (
 /turf/wall,
-/area/ship/trade/disused)
+/area/ship/trade/enclave)
 "lB" = (
 /obj/machinery/conveyor{
 	dir = 4;
@@ -1254,7 +1303,7 @@
 	},
 /obj/effect/decal/cleanable/dirt/visible,
 /turf/floor/tiled,
-/area/ship/trade/disused)
+/area/ship/trade/enclave)
 "oO" = (
 /obj/machinery/atmospherics/unary/vent_pump/on{
 	dir = 1;
@@ -1295,7 +1344,7 @@
 	dir = 1
 	},
 /turf/floor/tiled,
-/area/ship/trade/disused)
+/area/ship/trade/enclave)
 "pU" = (
 /obj/structure/window/basic,
 /obj/structure/curtain/open/bed{
@@ -1307,7 +1356,7 @@
 "qt" = (
 /obj/effect/decal/cleanable/dirt/visible,
 /turf/floor/tiled,
-/area/ship/trade/disused)
+/area/ship/trade/enclave)
 "qK" = (
 /obj/effect/paint/brown,
 /turf/wall,
@@ -1325,18 +1374,21 @@
 	},
 /obj/effect/decal/cleanable/dirt/visible,
 /obj/item/backpack/dufflebag,
-/obj/item/chems/rag,
+/obj/item/chems/glass/rag,
 /obj/item/chems/glass/bucket,
 /obj/machinery/firealarm{
-	pixel_y = 21
+	pixel_y = 25
 	},
 /obj/structure/closet,
 /turf/floor/tiled,
-/area/ship/trade/disused)
+/area/ship/trade/enclave)
 "rt" = (
-/obj/structure/chair/padded/beige,
+/obj/structure/bed/chair/padded/beige,
+/obj/abstract/landmark/start{
+	name = "Enclave Matriarch"
+	},
 /turf/floor/carpet/red,
-/area/ship/trade/disused)
+/area/ship/trade/enclave)
 "rv" = (
 /obj/item/radio/intercom{
 	dir = 8;
@@ -1364,6 +1416,10 @@
 	},
 /turf/floor/tiled/white,
 /area/ship/trade/livestock)
+"rX" = (
+/obj/structure/yinglet_nest,
+/turf/floor/carpet/green,
+/area/ship/trade/enclave)
 "sO" = (
 /turf/floor,
 /area/ship/trade/loading_bay)
@@ -1381,6 +1437,12 @@
 	},
 /turf/floor/plating,
 /area/ship/trade/livestock)
+"tt" = (
+/obj/abstract/landmark/start{
+	name = "Enclave Scout"
+	},
+/turf/floor/tiled/steel_grid,
+/area/ship/trade/loading_bay)
 "tD" = (
 /obj/structure/cable{
 	icon_state = "2-4"
@@ -1400,6 +1462,9 @@
 /obj/effect/floor_decal/corner/beige{
 	dir = 5
 	},
+/obj/abstract/landmark/start{
+	name = "Enclave Worker"
+	},
 /turf/floor/tiled,
 /area/ship/trade/loading_bay)
 "un" = (
@@ -1414,7 +1479,7 @@
 /obj/structure/lattice,
 /obj/effect/paint/brown,
 /turf/wall/r_wall/hull,
-/area/ship/trade/disused)
+/area/ship/trade/enclave)
 "vi" = (
 /obj/structure/mattress/dirty,
 /obj/item/shard{
@@ -1422,7 +1487,7 @@
 	name = "shank"
 	},
 /obj/machinery/newscaster{
-	pixel_x = 32;
+	pixel_x = 30;
 	dir = 4
 	},
 /turf/floor,
@@ -1444,12 +1509,6 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /turf/floor/tiled,
 /area/ship/trade/loading_bay)
-"wI" = (
-/obj/structure/loot_pile/surface/medicine_cabinet{
-	pixel_y = 18
-	},
-/turf/floor/carpet/green,
-/area/ship/trade/disused)
 "wP" = (
 /obj/structure/disposalpipe/trunk,
 /obj/structure/cable{
@@ -1461,7 +1520,7 @@
 	},
 /obj/machinery/alarm{
 	dir = 8;
-	pixel_x = 21
+	pixel_x = 24
 	},
 /turf/floor/tiled/white,
 /area/ship/trade/livestock)
@@ -1499,7 +1558,7 @@
 /turf/floor/tiled/white,
 /area/ship/trade/livestock)
 "xZ" = (
-/obj/machinery/apc{
+/obj/machinery/power/apc{
 	name = "south bump";
 	pixel_y = -22
 	},
@@ -1518,7 +1577,7 @@
 /obj/item/assembly/mousetrap,
 /obj/item/radio,
 /obj/item/bag/trash,
-/obj/item/chems/rag,
+/obj/item/chems/glass/rag,
 /obj/item/caution,
 /obj/item/caution,
 /obj/item/caution,
@@ -1542,7 +1601,7 @@
 	icon_state = "2-8"
 	},
 /turf/floor/tiled,
-/area/ship/trade/disused)
+/area/ship/trade/enclave)
 "yE" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 4
@@ -1562,7 +1621,7 @@
 /turf/floor/tiled/steel_grid,
 /area/ship/trade/loading_bay)
 "yT" = (
-/obj/machinery/centrifuge/mapped,
+/obj/machinery/honey_extractor,
 /obj/item/seeds/tomatoseed,
 /turf/floor,
 /area/ship/trade/aft_port_underside_maint)
@@ -1588,12 +1647,12 @@
 /area/ship/trade/livestock)
 "AO" = (
 /obj/structure/hygiene/drain,
-/mob/living/simple_animal/passive/mouse,
+/mob/living/simple_animal/passive/mouse/snaprat,
 /turf/floor,
 /area/ship/trade/aft_starboard_underside_maint)
 "AT" = (
 /turf/floor/carpet/green,
-/area/ship/trade/disused)
+/area/ship/trade/enclave)
 "AZ" = (
 /obj/machinery/smartfridge/secure/extract,
 /turf/floor/tiled/white,
@@ -1621,7 +1680,9 @@
 /turf/floor,
 /area/ship/trade/fore_port_underside_maint)
 "Dt" = (
-/obj/abstract/level_data_spawner/tradeship_basement,
+/obj/abstract/level_data_spawner/main_level{
+	name = "Tradeship Basement Deck"
+	},
 /turf/space,
 /area/space)
 "Dz" = (
@@ -1655,11 +1716,11 @@
 /obj/effect/decal/cleanable/generic,
 /obj/effect/decal/cleanable/dirt/visible,
 /turf/floor/tiled,
-/area/ship/trade/disused)
+/area/ship/trade/enclave)
 "Ff" = (
 /obj/structure/flora/pottedplant/bamboo,
 /turf/floor/carpet/red,
-/area/ship/trade/disused)
+/area/ship/trade/enclave)
 "Ft" = (
 /obj/effect/decal/cleanable/dirt/visible,
 /obj/structure/cable{
@@ -1670,11 +1731,6 @@
 	},
 /turf/floor,
 /area/ship/trade/undercomms)
-"Fy" = (
-/obj/effect/decal/cleanable/dirt/visible,
-/obj/structure/loot_pile/maint/trash,
-/turf/floor/tiled,
-/area/ship/trade/disused)
 "FD" = (
 /obj/item/mollusc/barnacle{
 	pixel_x = -5;
@@ -1722,10 +1778,11 @@
 /obj/structure/cable{
 	icon_state = "0-8"
 	},
-/obj/machinery/apc{
+/obj/machinery/power/apc{
 	name = "south bump";
 	pixel_y = -22
 	},
+/obj/structure/junkpile/mapped,
 /turf/floor/bluegrid,
 /area/ship/trade/undercomms)
 "HS" = (
@@ -1755,41 +1812,28 @@
 	},
 /obj/effect/decal/cleanable/dirt/visible,
 /turf/floor/tiled,
-/area/ship/trade/disused)
+/area/ship/trade/enclave)
 "Iv" = (
 /obj/effect/paint/brown,
 /turf/wall/r_wall/hull,
 /area/ship/trade/livestock)
-"IA" = (
-/obj/structure/loot_pile/maint/junk,
-/turf/floor/carpet/green,
-/area/ship/trade/disused)
 "IG" = (
-/obj/structure/chair/comfy/green{
+/obj/structure/bed/chair/comfy/green{
 	dir = 1
 	},
-/obj/machinery/apc{
+/obj/machinery/power/apc{
 	name = "south bump";
 	pixel_y = -22
 	},
 /obj/structure/cable{
 	icon_state = "0-4"
 	},
-/turf/floor/laminate/walnut,
-/area/ship/trade/disused)
+/turf/floor/wood/walnut,
+/area/ship/trade/enclave)
 "II" = (
 /obj/structure/stairs/long/west,
 /turf/floor/tiled/steel_grid,
 /area/ship/trade/loading_bay)
-"IO" = (
-/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
-/obj/machinery/atmospherics/pipe/simple/hidden/supply,
-/obj/structure/cable{
-	icon_state = "1-2"
-	},
-/obj/structure/loot_pile/maint/boxfort,
-/turf/floor,
-/area/ship/trade/fore_port_underside_maint)
 "IQ" = (
 /obj/structure/disposalpipe/trunk{
 	dir = 4
@@ -1848,7 +1892,7 @@
 /turf/wall/r_wall/hull,
 /area/ship/trade/undercomms)
 "Lx" = (
-/obj/machinery/apc{
+/obj/machinery/power/apc{
 	dir = 4;
 	pixel_x = 22
 	},
@@ -1863,8 +1907,8 @@
 /obj/structure/bed,
 /obj/item/bedsheet/rainbow,
 /obj/structure/curtain/open/bed,
-/turf/floor/laminate/walnut,
-/area/ship/trade/disused)
+/turf/floor/wood/walnut,
+/area/ship/trade/enclave)
 "LH" = (
 /obj/machinery/atmospherics/pipe/manifold/hidden/scrubbers{
 	dir = 8
@@ -1895,7 +1939,7 @@
 	},
 /obj/structure/extinguisher_cabinet{
 	pixel_x = -8;
-	pixel_y = -29;
+	pixel_y = -28;
 	dir = 1
 	},
 /turf/floor/tiled/white,
@@ -1904,13 +1948,16 @@
 /obj/structure/sign/warning/deathsposal{
 	pixel_y = 32
 	},
+/obj/abstract/landmark/start{
+	name = "Enclave Worker"
+	},
 /turf/floor,
 /area/ship/trade/loading_bay)
 "Mb" = (
 /obj/machinery/atmospherics/unary/vent_scrubber/on,
 /obj/machinery/alarm{
 	dir = 4;
-	pixel_x = -21
+	pixel_x = -24
 	},
 /turf/floor/tiled/techfloor/grid,
 /area/ship/trade/undercomms)
@@ -1926,7 +1973,7 @@
 /area/ship/trade/livestock)
 "MI" = (
 /obj/machinery/light_switch{
-	pixel_x = 24;
+	pixel_x = 20;
 	dir = 8
 	},
 /obj/structure/cable{
@@ -1979,25 +2026,19 @@
 /obj/item/trash/mollusc_shell,
 /turf/floor,
 /area/ship/trade/fore_port_underside_maint)
+"OY" = (
+/obj/structure/junkpile/mapped,
+/obj/item/clothing/head/helmet/space/void/yinglet/matriarch,
+/obj/item/clothing/suit/space/void/yinglet/matriarch,
+/obj/structure/closet,
+/turf/floor/carpet/red,
+/area/ship/trade/enclave)
 "Pa" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 9
 	},
 /turf/floor,
-/area/ship/trade/disused)
-"PE" = (
-/obj/machinery/atmospherics/pipe/simple/hidden/supply{
-	dir = 4
-	},
-/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
-	dir = 4
-	},
-/obj/structure/cable{
-	icon_state = "4-8"
-	},
-/obj/structure/loot_pile/maint/junk,
-/turf/floor,
-/area/ship/trade/fore_port_underside_maint)
+/area/ship/trade/enclave)
 "PF" = (
 /obj/effect/floor_decal/industrial/warning{
 	dir = 8;
@@ -2019,10 +2060,12 @@
 /turf/floor,
 /area/ship/trade/aft_starboard_underside_maint)
 "Qh" = (
-/obj/structure/table/laminate/mahogany,
+/obj/structure/table/woodentable/mahogany,
 /obj/item/cell/crap/empty,
-/turf/floor/laminate/walnut,
-/area/ship/trade/disused)
+/obj/item/gun/launcher/bow/crossbow,
+/obj/item/stack/material/rods,
+/turf/floor/wood/walnut,
+/area/ship/trade/enclave)
 "Qv" = (
 /obj/effect/floor_decal/industrial/warning{
 	dir = 4;
@@ -2058,17 +2101,16 @@
 /obj/item/crowbar/red,
 /obj/effect/decal/cleanable/dirt/visible,
 /obj/item/stool/padded,
+/obj/abstract/landmark/start{
+	name = "Enclave Patriarch"
+	},
 /turf/floor,
-/area/ship/trade/disused)
-"RR" = (
-/obj/structure/loot_pile/maint/boxfort,
-/turf/floor/carpet/red,
-/area/ship/trade/disused)
+/area/ship/trade/enclave)
 "Ss" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /obj/machinery/alarm{
 	dir = 4;
-	pixel_x = -21
+	pixel_x = -24
 	},
 /obj/machinery/atmospherics/pipe/manifold/hidden/scrubbers{
 	dir = 8
@@ -2081,7 +2123,7 @@
 "SC" = (
 /obj/effect/paint/brown,
 /turf/wall/r_wall/hull,
-/area/ship/trade/disused)
+/area/ship/trade/enclave)
 "SE" = (
 /obj/machinery/door/airlock/hatch/autoname/general,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
@@ -2097,21 +2139,23 @@
 	pixel_y = 20
 	},
 /obj/effect/decal/cleanable/dirt/visible,
-/obj/structure/loot_pile/maint/junk,
 /turf/floor,
-/area/ship/trade/disused)
+/area/ship/trade/enclave)
 "TA" = (
 /obj/machinery/light,
 /turf/floor/tiled/techfloor/grid,
 /area/ship/trade/livestock)
 "Ua" = (
-/obj/structure/chair/wood/walnut,
+/obj/structure/bed/chair/wood/walnut,
+/obj/abstract/landmark/start{
+	name = "Enclave Matriarch"
+	},
 /turf/floor/carpet/red,
-/area/ship/trade/disused)
+/area/ship/trade/enclave)
 "Ug" = (
 /obj/structure/curtain/medical,
 /turf/floor,
-/area/ship/trade/disused)
+/area/ship/trade/enclave)
 "UI" = (
 /obj/structure/disposaloutlet{
 	dir = 4
@@ -2123,8 +2167,8 @@
 /area/ship/trade/loading_bay)
 "VT" = (
 /obj/machinery/hologram/holopad/longrange,
-/turf/floor/laminate/walnut,
-/area/ship/trade/disused)
+/turf/floor/wood/walnut,
+/area/ship/trade/enclave)
 "Xe" = (
 /turf/wall,
 /area/ship/trade/fore_port_underside_maint)
@@ -2145,7 +2189,7 @@
 	icon_state = "4-8"
 	},
 /turf/floor/plating,
-/area/ship/trade/disused)
+/area/ship/trade/enclave)
 "Yc" = (
 /obj/effect/paint/brown,
 /turf/wall,
@@ -2162,7 +2206,7 @@
 /area/ship/trade/undercomms)
 "Ym" = (
 /turf/floor/carpet/red,
-/area/ship/trade/disused)
+/area/ship/trade/enclave)
 "YH" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 4
@@ -2199,7 +2243,7 @@
 /turf/floor,
 /area/ship/trade/aft_starboard_underside_maint)
 "Zz" = (
-/obj/machinery/apc{
+/obj/machinery/power/apc{
 	name = "south bump";
 	pixel_y = -22
 	},
@@ -4816,7 +4860,7 @@ Gb
 fp
 ne
 ne
-IO
+ne
 ne
 aS
 Ss
@@ -4893,9 +4937,9 @@ aa
 aa
 SC
 Ff
-Ym
+OY
 Xe
-PE
+Nq
 ak
 ak
 ak
@@ -5400,7 +5444,7 @@ sO
 bL
 II
 bz
-yQ
+tt
 au
 ay
 aC
@@ -5482,7 +5526,7 @@ sO
 bL
 yQ
 bz
-yQ
+tt
 bP
 av
 aD
@@ -5633,7 +5677,7 @@ SC
 rp
 Iu
 oG
-Fy
+qt
 aT
 yO
 LO
@@ -5876,7 +5920,7 @@ aa
 aa
 aa
 SC
-wI
+rX
 Ym
 JQ
 Yh
@@ -5958,8 +6002,8 @@ aa
 aa
 aa
 SC
-IA
-RR
+rX
+fB
 JQ
 lv
 DT

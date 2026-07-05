@@ -47,7 +47,7 @@
 /turf/floor/plating,
 /area/ship/trade/maintenance/solars)
 "ai" = (
-/obj/structure/chair/wood,
+/obj/structure/bed/chair/wood,
 /turf/floor/reinforced/airless,
 /area/space)
 "aj" = (
@@ -495,7 +495,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 4
 	},
-/obj/machinery/apc{
+/obj/machinery/power/apc{
 	pixel_y = -22
 	},
 /obj/structure/cable{
@@ -554,7 +554,9 @@
 /turf/floor/plating,
 /area/ship/trade/bridge_unused)
 "dm" = (
-/obj/abstract/level_data_spawner/tradeship_upper,
+/obj/abstract/level_data_spawner/main_level{
+	name = "Tradeship Upper Deck"
+	},
 /turf/space,
 /area/space)
 "dq" = (
@@ -712,7 +714,7 @@
 /area/ship/trade/command/bridge_upper)
 "oq" = (
 /obj/random/trash,
-/obj/machinery/apc{
+/obj/machinery/power/apc{
 	dir = 8;
 	pixel_x = -22
 	},
@@ -787,7 +789,7 @@
 	dir = 4;
 	icon_state = "tube1"
 	},
-/obj/machinery/apc{
+/obj/machinery/power/apc{
 	dir = 1;
 	name = "Communications APC";
 	pixel_y = 22
@@ -820,7 +822,7 @@
 /area/space)
 "wc" = (
 /obj/effect/floor_decal/steeldecal/steel_decals6,
-/obj/machinery/apc{
+/obj/machinery/power/apc{
 	dir = 1;
 	pixel_y = 22
 	},

@@ -37,6 +37,10 @@
 "Ng" = (
 /turf/wall/natural/basalt/shaded_hills,
 /area/shaded_hills/caves/deep)
+"SH" = (
+/obj/random/hostile/cave,
+/turf/floor/rock/basalt,
+/area/shaded_hills/caves/deep/poi)
 
 (1,1,1) = {"
 mZ
@@ -7755,7 +7759,7 @@ um
 MT
 MT
 MT
-az
+SH
 MT
 MT
 MT
@@ -12138,7 +12142,7 @@ um
 um
 um
 MT
-az
+SH
 um
 um
 um
@@ -14661,7 +14665,7 @@ um
 um
 MT
 MT
-az
+SH
 MT
 MT
 MT

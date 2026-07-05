@@ -1,22 +1,21 @@
 /proc/drake_spend_sap(mob/living/user, amount)
 	var/obj/item/organ/internal/drake_gizzard/gizzard = user.get_organ(BP_DRAKE_GIZZARD)
-	if(!REAGENT_TOTAL_VOLUME(gizzard?.sap_crop))
+	if(!gizzard?.sap_crop?.total_volume)
 		return FALSE
-	if(!gizzard.sap_crop.has_reagent(/decl/material/liquid/sifsap, amount))
+	if(LAZYACCESS(gizzard.sap_crop.reagent_volumes, /decl/material/liquid/sifsap) < amount)
 		return FALSE
 	gizzard.sap_crop.remove_reagent(/decl/material/liquid/sifsap, amount)
 	return TRUE
 
 /proc/drake_has_sap(mob/living/user, amount)
 	var/obj/item/organ/internal/drake_gizzard/gizzard = user.get_organ(BP_DRAKE_GIZZARD)
-	return REAGENT_TOTAL_VOLUME(gizzard?.sap_crop) >= amount
+	return gizzard?.sap_crop?.total_volume >= amount
 
 /proc/drake_add_sap(mob/living/user, amount)
 	var/obj/item/organ/internal/drake_gizzard/gizzard = user.get_organ(BP_DRAKE_GIZZARD)
-	var/max_volume = REAGENT_MAXIMUM_VOLUME(gizzard?.sap_crop)
-	if(!max_volume)
+	if(!gizzard?.sap_crop?.maximum_volume)
 		return FALSE
-	if(REAGENT_VOLUME(gizzard.sap_crop, /decl/material/liquid/sifsap) >= max_volume)
+	if(LAZYACCESS(gizzard.sap_crop.reagent_volumes, /decl/material/liquid/sifsap) >= gizzard.sap_crop.maximum_volume)
 		return FALSE
 	gizzard.sap_crop.add_reagent(/decl/material/liquid/sifsap, amount)
 	return TRUE

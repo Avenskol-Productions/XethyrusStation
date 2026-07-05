@@ -6,6 +6,7 @@
 	r_pocket = /obj/item/radio
 	id_type = /obj/item/card/id/gold
 	l_ear = /obj/item/radio/headset/heads/captain
+	suit = /obj/item/clothing/suit/jacket/redcoat/officer
 
 /decl/outfit/job/tradeship/captain/post_equip(var/mob/living/wearer)
 	..()
@@ -23,6 +24,7 @@
 	shoes = /obj/item/clothing/shoes/dress
 	glasses = /obj/item/clothing/glasses/sunglasses/big
 	hands = list(/obj/item/clipboard)
+	suit = /obj/item/clothing/suit/jacket/redcoat/officiated
 	id_type = /obj/item/card/id/silver
 	pda_type = /obj/item/modular_computer/pda/heads/hop
 	l_ear = /obj/item/radio/headset/heads/hop

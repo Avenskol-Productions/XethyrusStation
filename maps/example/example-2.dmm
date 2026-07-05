@@ -436,7 +436,7 @@
 /turf/floor/tiled/steel_grid,
 /area/example/second)
 "Ci" = (
-/obj/machinery/debug_items/infinite_generator,
+/obj/machinery/power/debug_items/infinite_generator,
 /obj/structure/cable/yellow,
 /turf/floor/tiled/white,
 /area/example/second)
@@ -700,7 +700,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden{
 	dir = 4
 	},
-/obj/machinery/apc{
+/obj/machinery/power/apc{
 	dir = 1;
 	pixel_y = 21
 	},

@@ -12,6 +12,7 @@
 		if(strata_override)
 			var/decl/strata/strata_info = GET_DECL(strata_override)
 			. = strata_info.ores_sparse
+			. = strata_info.ores_sparse
 		if(!.)
 			. = SSmaterials.weighted_minerals_sparse
 	else
@@ -25,14 +26,14 @@
 /decl/closet_appearance/crate/ministation
 	decals = null
 	extra_decals = null
-	base_icon =  'maps/ministation/bin.dmi'
+	base_icon =  'bin.dmi'
 	decal_icon = 'icons/obj/closets/decals/crate.dmi'
 	color = COLOR_WHITE
 
 /obj/structure/closet/crate/bin/ministation
 	name = "garbage bin"
 	desc = "A large bin for putting trash in."
-	icon = 'maps/ministation/bin.dmi'
+	icon = 'bin.dmi'
 	icon_state = "base"
 	closet_appearance = /decl/closet_appearance/crate/ministation
 	storage_types = CLOSET_STORAGE_MOBS | CLOSET_STORAGE_ITEMS
@@ -65,6 +66,7 @@
 //cameras
 /obj/machinery/camera/network/ministation/sat
 	preset_channels = list("Satellite")
+	req_access = list(access_engine)
 
 /obj/machinery/camera/motion/ministation
 	preset_channels = list("Satellite")
@@ -72,6 +74,7 @@
 /obj/machinery/camera/network/command
 	preset_channels = list("Command")
 	initial_access = list(access_bridge)
+	req_access = list(access_bridge)
 
 /obj/machinery/camera/network/hallway
 	preset_channels = list("Hallway")

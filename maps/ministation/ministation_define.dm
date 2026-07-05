@@ -1,26 +1,28 @@
 /datum/map/ministation
 	name = "Ministation"
-	full_name = "Tradepost Zebra"
+	full_name = "Tradepost Mollusc"
 	path = "ministation"
 	ground_noun = "floor"
 
-	station_name = "Tradepost Zebra"
-	station_short = "Zebra"
+	station_name = "Tradepost Mollusc"
+	station_short = "Mollusc"
 
-	dock_name     = "Salvia Station"
+	dock_name     = "Val Salia Station"
 	boss_name     = "Trademaster"
 	boss_short    = "Admin"
-	company_name  = "Tradehouse Administration"
-	company_short = "Admin"
+	company_name  = "Tradehouse Ivenmoth"
+	company_short = "Ivenmoth"
 
 	lobby_screens = list('maps/ministation/ministation_lobby.png')
 
 	overmap_ids = list(OVERMAP_ID_SPACE)
-	num_exoplanets = 3
-	away_site_budget = 3
+	num_exoplanets = 0
+	away_site_budget = 0
 	lobby_tracks = list(
 		/decl/music_track/absconditus,
-		/decl/music_track/level3_mod
+		/decl/music_track/level3_mod,
+		/decl/music_track/tintin,
+		/decl/music_track/cleanrooms
 	)
 
 	shuttle_docked_message = "The public ferry to %dock_name% has docked with the station. It will depart in approximately %ETD%"

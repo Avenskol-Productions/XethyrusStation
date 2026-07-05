@@ -1,5 +1,6 @@
 /decl/outfit/job/tradeship/hand/researcher
 	name = "Tradeship - Job - Head Researcher"
+	suit = /obj/item/clothing/suit/jacket/redcoat/service/officiated
 	shoes = /obj/item/clothing/shoes/dress
 	pda_type = /obj/item/modular_computer/pda/science
 	id_type = /obj/item/card/id/tradeship/science/head
@@ -12,6 +13,7 @@
 
 /decl/outfit/job/tradeship/hand/researcher/junior
 	name = "Tradeship - Job - Junior Researcher"
+	suit = /obj/item/clothing/suit/jacket/redcoat/service
 	id_type = /obj/item/card/id/tradeship/science
 	l_ear = /obj/item/radio/headset/headset_sci
 

@@ -20,10 +20,16 @@
 /obj/structure/cable/blue{
 	icon_state = "1-2"
 	},
+/obj/machinery/button/access/exterior{
+	id_tag = "mule_port_dock";
+	pixel_x = 21;
+	pixel_y = 11;
+	dir = 1
+	},
 /turf/floor/tiled/techfloor/grid,
 /area/liberia/dockinghall)
 "ad" = (
-/obj/structure/chair/comfy/captain{
+/obj/structure/bed/chair/comfy/captain{
 	dir = 4
 	},
 /obj/effect/floor_decal/corner/blue/mono,
@@ -146,7 +152,7 @@
 	},
 /obj/effect/floor_decal/corner_techfloor_grid,
 /obj/effect/floor_decal/techfloor/corner,
-/obj/machinery/apc/liberia{
+/obj/machinery/power/apc/liberia{
 	dir = 1;
 	name = "north bump";
 	pixel_y = 24
@@ -326,7 +332,7 @@
 /turf/floor/tiled/techfloor/grid,
 /area/liberia/engineeringengines)
 "aO" = (
-/obj/structure/chair/office/dark{
+/obj/structure/bed/chair/office/dark{
 	dir = 8
 	},
 /turf/floor/tiled/steel_grid,
@@ -567,52 +573,13 @@
 /area/liberia/traidingroom)
 "bl" = (
 /obj/structure/rack,
-/obj/item/bag/cash,
 /obj/effect/floor_decal/borderfloor{
 	dir = 5
 	},
 /obj/effect/floor_decal/corner/green{
 	dir = 8
 	},
-/obj/item/cash/c1000{
-	desc = "It's worth 13000 Thalers. Who the fuck made it?"
-	},
-/obj/item/cash/c1000{
-	desc = "It's worth 13000 Thalers. Who the fuck made it?"
-	},
-/obj/item/cash/c1000{
-	desc = "It's worth 13000 Thalers. Who the fuck made it?"
-	},
-/obj/item/cash/c1000{
-	desc = "It's worth 13000 Thalers. Who the fuck made it?"
-	},
-/obj/item/cash/c1000{
-	desc = "It's worth 13000 Thalers. Who the fuck made it?"
-	},
-/obj/item/cash/c1000{
-	desc = "It's worth 13000 Thalers. Who the fuck made it?"
-	},
-/obj/item/cash/c1000{
-	desc = "It's worth 13000 Thalers. Who the fuck made it?"
-	},
-/obj/item/cash/c1000{
-	desc = "It's worth 13000 Thalers. Who the fuck made it?"
-	},
-/obj/item/cash/c1000{
-	desc = "It's worth 13000 Thalers. Who the fuck made it?"
-	},
-/obj/item/cash/c1000{
-	desc = "It's worth 13000 Thalers. Who the fuck made it?"
-	},
-/obj/item/cash/c1000{
-	desc = "It's worth 13000 Thalers. Who the fuck made it?"
-	},
-/obj/item/cash/c1000{
-	desc = "It's worth 13000 Thalers. Who the fuck made it?"
-	},
-/obj/item/cash/c1000{
-	desc = "It's worth 13000 Thalers. Who the fuck made it?"
-	},
+/obj/item/bag/cash/filled,
 /turf/floor/tiled/monotile,
 /area/liberia/traidingroom)
 "bm" = (
@@ -624,7 +591,7 @@
 /turf/floor/plating,
 /area/liberia/bridge)
 "bn" = (
-/obj/structure/chair/wood/walnut,
+/obj/structure/bed/chair/wood/walnut,
 /obj/effect/floor_decal/borderfloor{
 	dir = 4
 	},
@@ -703,7 +670,7 @@
 /area/liberia/mule)
 "bt" = (
 /obj/effect/floor_decal/corner/brown/half,
-/obj/machinery/apc/liberia{
+/obj/machinery/power/apc/liberia{
 	dir = 1;
 	name = "merchant north bump";
 	pixel_y = 24
@@ -838,7 +805,7 @@
 /turf/floor/carpet/blue2,
 /area/liberia/mule)
 "bE" = (
-/obj/structure/chair/shuttle/blue{
+/obj/structure/bed/chair/shuttle/blue{
 	dir = 8
 	},
 /turf/floor/carpet/blue2,
@@ -859,7 +826,7 @@
 /obj/structure/cable/blue{
 	icon_state = "1-4"
 	},
-/turf/floor/laminate/walnut,
+/turf/floor/wood/walnut,
 /area/liberia/bar)
 "bH" = (
 /obj/machinery/door/firedoor,
@@ -1013,6 +980,9 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/cyan{
 	dir = 4
 	},
+/obj/machinery/atm{
+	pixel_y = 30
+	},
 /turf/floor/tiled,
 /area/liberia/mule)
 "bV" = (
@@ -1050,42 +1020,39 @@
 /turf/floor/plating,
 /area/liberia/mule)
 "bZ" = (
-/obj/machinery/atmospherics/unary/vent_pump/high_volume/external_air{
-	id_tag = "merchant_ship_vent"
-	},
-/obj/structure/catwalk,
 /obj/structure/closet/emcloset,
 /obj/machinery/light/small{
 	dir = 1
 	},
+/obj/machinery/atmospherics/unary/vent_pump/high_volume/external_air{
+	dir = 1;
+	id_tag = "mule_port_shuttle_dock_pump_out_internal"
+	},
+/obj/structure/catwalk,
 /turf/floor/plating,
 /area/liberia/mule)
 "ca" = (
-/obj/machinery/button/access/exterior{
-	id_tag = "mule_port_shuttle_dock";
-	pixel_x = 6;
-	pixel_y = 28
-	},
-/obj/machinery/button/access/interior{
-	id_tag = "mule_port_shuttle_dock";
-	name = "interior access button";
-	pixel_x = -6;
-	pixel_y = 28
-	},
 /obj/effect/decal/cleanable/dirt/visible,
-/obj/machinery/atmospherics/unary/vent_pump/high_volume/external_air{
-	id_tag = "merchant_ship_vent"
-	},
-/obj/structure/catwalk,
 /obj/machinery/embedded_controller/radio/airlock/docking_port{
 	dir = 8;
 	id_tag = "mule_port_shuttle_dock";
 	pixel_x = 20;
-	tag_airpump = "merchant_ship_vent";
+	tag_airpump = "merchant_ship_pump";
 	tag_chamber_sensor = "merchant_ship_sensor";
 	tag_exterior_door = "merchant_ship_exterior";
-	tag_interior_door = "merchant_ship_interior"
+	tag_interior_door = "merchant_ship_interior";
+	cycle_to_external_air = 1;
+	tag_pump_out_internal = "mule_port_shuttle_dock_pump_out_internal";
+	tag_pump_out_external = "mule_port_shuttle_dock_pump_out_external"
 	},
+/obj/machinery/atmospherics/unary/vent_pump/high_volume/external_air{
+	dir = 1;
+	id_tag = "mule_port_shuttle_dock_pump_out_internal"
+	},
+/obj/structure/fuel_port/hydrogen{
+	pixel_y = 28
+	},
+/obj/structure/catwalk,
 /turf/floor/plating,
 /area/liberia/mule)
 "cb" = (
@@ -1114,7 +1081,7 @@
 	req_access = list("ACCESS_MERCHANT");
 	dir = 1
 	},
-/obj/structure/chair/shuttle/blue{
+/obj/structure/bed/chair/shuttle/blue{
 	dir = 8
 	},
 /turf/floor/carpet/blue2,
@@ -1139,7 +1106,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 4
 	},
-/turf/floor/laminate/walnut,
+/turf/floor/wood/walnut,
 /area/liberia/mule)
 "cg" = (
 /obj/machinery/door/airlock/hatch{
@@ -1155,7 +1122,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/cyan{
 	dir = 4
 	},
-/turf/floor/laminate/walnut,
+/turf/floor/wood/walnut,
 /area/liberia/mule)
 "ch" = (
 /obj/machinery/atmospherics/pipe/manifold/hidden/scrubbers,
@@ -1386,21 +1353,30 @@
 	name = "Ship Exterior"
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/red,
+/obj/machinery/button/access/interior{
+	id_tag = "mule_port_shuttle_dock";
+	name = "interior access button";
+	dir = 8;
+	pixel_x = -9;
+	pixel_y = 26
+	},
 /turf/floor/tiled/techfloor/grid,
 /area/liberia/mule)
 "cz" = (
-/obj/machinery/atmospherics/pipe/manifold4w/hidden,
+/obj/machinery/atmospherics/pipe/manifold/hidden{
+	dir = 1
+	},
 /obj/structure/catwalk,
 /turf/floor/plating,
 /area/liberia/mule)
 "cA" = (
-/obj/machinery/atmospherics/pipe/manifold/hidden{
-	dir = 4
-	},
 /obj/machinery/airlock_sensor{
 	id_tag = "merchant_ship_sensor";
 	pixel_x = 28;
 	dir = 8
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden{
+	dir = 10
 	},
 /obj/structure/catwalk,
 /turf/floor/plating,
@@ -1448,7 +1424,7 @@
 /obj/effect/floor_decal/techfloor{
 	dir = 1
 	},
-/obj/machinery/apc/liberia{
+/obj/machinery/power/apc/liberia{
 	dir = 1;
 	name = "north bump";
 	pixel_y = 24
@@ -1460,7 +1436,7 @@
 /turf/floor/tiled/techfloor/grid,
 /area/liberia/engineeringengines)
 "cG" = (
-/obj/structure/chair/office/dark,
+/obj/structure/bed/chair/office/dark,
 /obj/effect/floor_decal/spline/fancy/wood{
 	dir = 9
 	},
@@ -1517,7 +1493,7 @@
 /obj/machinery/computer/ship/sensors{
 	dir = 1
 	},
-/turf/floor/laminate/walnut,
+/turf/floor/wood/walnut,
 /area/liberia/mule)
 "cN" = (
 /obj/effect/paint/silver,
@@ -1546,7 +1522,7 @@
 /turf/floor/tiled/dark,
 /area/liberia/mule)
 "cQ" = (
-/obj/structure/chair/office/comfy/brown{
+/obj/structure/bed/chair/office/comfy/brown{
 	dir = 4
 	},
 /obj/structure/cable/blue{
@@ -1645,7 +1621,7 @@
 /turf/floor/tiled/techfloor,
 /area/liberia/engineeringengines)
 "cZ" = (
-/obj/structure/table/laminate,
+/obj/structure/table/woodentable/walnut,
 /obj/machinery/chemical_dispenser/bar_coffee{
 	dir = 1
 	},
@@ -1734,14 +1710,14 @@
 /turf/floor/tiled/dark/monotile,
 /area/liberia/bridge)
 "di" = (
-/obj/machinery/atmospherics/unary/vent_pump/high_volume/external_air{
-	dir = 1;
-	id_tag = "merchant_ship_vent"
-	},
-/obj/structure/catwalk,
 /obj/structure/cable/blue{
 	icon_state = "4-8"
 	},
+/obj/machinery/atmospherics/unary/vent_pump/high_volume/external_air{
+	dir = 1;
+	id_tag = "merchant_ship_pump"
+	},
+/obj/structure/catwalk,
 /turf/floor/plating,
 /area/liberia/mule)
 "dk" = (
@@ -1763,22 +1739,18 @@
 /turf/floor/tiled/steel_grid,
 /area/liberia/atmos)
 "dl" = (
-/obj/machinery/atmospherics/unary/vent_pump/high_volume{
-	dir = 1;
-	id_tag = "merchant_ship_vent"
-	},
 /obj/structure/sign/warning/airlock{
 	dir = 8;
 	pixel_x = 32
 	},
-/obj/structure/catwalk,
 /obj/structure/cable/blue{
 	icon_state = "2-8"
 	},
-/obj/structure/fuel_port/hydrogen{
-	pixel_x = 32;
-	pixel_y = -32
+/obj/machinery/atmospherics/unary/vent_pump/high_volume/external_air{
+	dir = 1;
+	id_tag = "merchant_ship_pump"
 	},
+/obj/structure/catwalk,
 /turf/floor/plating,
 /area/liberia/mule)
 "dm" = (
@@ -1921,7 +1893,7 @@
 	icon_state = "0-2"
 	},
 /obj/random/powercell,
-/obj/machinery/apc/liberia{
+/obj/machinery/power/apc/liberia{
 	dir = 1;
 	name = "merchant north bump";
 	pixel_y = 24
@@ -2451,8 +2423,8 @@
 	anchored = 1;
 	name = "anchored emergency closet"
 	},
-/obj/item/clothing/head/helmet/space/void,
-/obj/item/clothing/suit/space/void,
+/obj/item/clothing/head/helmet/space/void/yinglet/merchant,
+/obj/item/clothing/suit/space/void/yinglet/merchant,
 /turf/floor/tiled/monotile,
 /area/liberia/hallway)
 "em" = (
@@ -2484,9 +2456,6 @@
 /turf/floor/tiled/dark,
 /area/liberia/bridge)
 "ep" = (
-/obj/machinery/atm{
-	pixel_y = -30
-	},
 /obj/structure/window/reinforced{
 	dir = 4
 	},
@@ -2494,6 +2463,8 @@
 	req_access = newlist()
 	},
 /obj/effect/floor_decal/industrial/outline/yellow,
+/obj/random/toy,
+/obj/item/box/fancy/cigar,
 /turf/floor/tiled/steel_grid,
 /area/liberia/mule)
 "eq" = (
@@ -2593,11 +2564,6 @@
 	locked = 1;
 	name = "Ship Exterior"
 	},
-/obj/machinery/button/access/exterior{
-	id_tag = "mule_port_shuttle_dock";
-	pixel_x = -28;
-	dir = 4
-	},
 /obj/structure/cable/blue{
 	icon_state = "1-2"
 	},
@@ -2607,6 +2573,11 @@
 	shuttle_tag = "Mule";
 	port_tag = "docking port";
 	dock_target = "mule_port_shuttle_dock"
+	},
+/obj/machinery/button/access/exterior{
+	id_tag = "mule_port_shuttle_dock";
+	pixel_x = -21;
+	pixel_y = -13
 	},
 /turf/floor/tiled/techfloor/grid,
 /area/liberia/mule)
@@ -2788,7 +2759,7 @@
 /area/liberia/medbay)
 "eS" = (
 /obj/machinery/body_scanconsole,
-/obj/machinery/apc/liberia{
+/obj/machinery/power/apc/liberia{
 	dir = 4;
 	name = "east bump";
 	pixel_x = 24
@@ -3123,7 +3094,7 @@
 "fx" = (
 /obj/effect/floor_decal/techfloor,
 /obj/structure/table,
-/obj/machinery/apc/liberia{
+/obj/machinery/power/apc/liberia{
 	name = "south bump";
 	pixel_y = -24
 	},
@@ -3225,13 +3196,13 @@
 	dir = 1;
 	pixel_y = -24
 	},
-/turf/floor/laminate/walnut,
+/turf/floor/wood/walnut,
 /area/liberia/bar)
 "fI" = (
 /obj/structure/closet/emcloset,
 /obj/effect/floor_decal/industrial/outline/yellow,
-/obj/item/clothing/head/helmet/space/void,
-/obj/item/clothing/suit/space/void,
+/obj/item/clothing/head/helmet/space/void/yinglet/merchant,
+/obj/item/clothing/suit/space/void/yinglet/merchant,
 /turf/floor/tiled/monotile,
 /area/liberia/hallway)
 "fJ" = (
@@ -3301,7 +3272,7 @@
 /obj/effect/floor_decal/spline/fancy/wood{
 	dir = 9
 	},
-/obj/structure/chair/wood/walnut{
+/obj/structure/bed/chair/wood/walnut{
 	dir = 4
 	},
 /turf/floor/carpet,
@@ -3313,7 +3284,7 @@
 /obj/effect/floor_decal/spline/fancy/wood{
 	dir = 1
 	},
-/obj/structure/table/laminate,
+/obj/structure/table/woodentable/walnut,
 /obj/item/flashlight/lamp/green,
 /turf/floor/carpet,
 /area/liberia/bar)
@@ -3321,34 +3292,34 @@
 /obj/effect/floor_decal/spline/fancy/wood{
 	dir = 5
 	},
-/obj/structure/chair/wood/walnut{
+/obj/structure/bed/chair/wood/walnut{
 	dir = 8
 	},
 /turf/floor/carpet,
 /area/liberia/bar)
 "fR" = (
-/obj/structure/chair/wood/walnut{
+/obj/structure/bed/chair/wood/walnut{
 	dir = 4
 	},
 /obj/machinery/alarm/liberia{
 	pixel_y = 24
 	},
 /obj/abstract/submap_landmark/spawnpoint/liberia,
-/turf/floor/laminate/ebony,
+/turf/floor/wood/ebony,
 /area/liberia/bar)
 "fS" = (
-/obj/structure/table/laminate,
+/obj/structure/table/woodentable/walnut,
 /obj/machinery/atmospherics/unary/vent_scrubber/on,
 /obj/machinery/light{
 	dir = 1
 	},
-/turf/floor/laminate/ebony,
+/turf/floor/wood/ebony,
 /area/liberia/bar)
 "fT" = (
-/obj/structure/chair/wood/walnut{
+/obj/structure/bed/chair/wood/walnut{
 	dir = 8
 	},
-/obj/machinery/apc/liberia{
+/obj/machinery/power/apc/liberia{
 	dir = 1;
 	name = "north bump";
 	pixel_y = 24
@@ -3357,29 +3328,29 @@
 	icon_state = "0-2"
 	},
 /obj/abstract/submap_landmark/spawnpoint/liberia,
-/turf/floor/laminate/ebony,
+/turf/floor/wood/ebony,
 /area/liberia/bar)
 "fU" = (
-/obj/structure/table/laminate,
+/obj/structure/table/woodentable/walnut,
 /obj/random/drinkbottle,
 /obj/random/drinkbottle,
 /obj/structure/window/reinforced{
 	dir = 8
 	},
-/turf/floor/laminate/ebony,
+/turf/floor/wood/ebony,
 /area/liberia/bar)
 "fV" = (
-/obj/structure/table/laminate,
+/obj/structure/table/woodentable/walnut,
 /obj/machinery/chemical_dispenser/bar_soft/full,
-/turf/floor/laminate/ebony,
+/turf/floor/wood/ebony,
 /area/liberia/bar)
 "fW" = (
-/obj/structure/table/laminate,
+/obj/structure/table/woodentable/walnut,
 /obj/machinery/light{
 	dir = 4
 	},
 /obj/machinery/chemical_dispenser/bar_alc/full,
-/turf/floor/laminate/ebony,
+/turf/floor/wood/ebony,
 /area/liberia/bar)
 "fX" = (
 /obj/effect/floor_decal/techfloor{
@@ -3473,7 +3444,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 4
 	},
-/obj/structure/chair/office/dark{
+/obj/structure/bed/chair/office/dark{
 	dir = 1
 	},
 /turf/floor/tiled,
@@ -3492,14 +3463,14 @@
 /obj/effect/floor_decal/spline/fancy/wood{
 	dir = 8
 	},
-/obj/structure/chair/wood/walnut{
+/obj/structure/bed/chair/wood/walnut{
 	dir = 4
 	},
 /turf/floor/carpet,
 /area/liberia/bar)
 "gg" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
-/obj/structure/table/laminate,
+/obj/structure/table/woodentable/walnut,
 /obj/item/deck/cards,
 /turf/floor/carpet,
 /area/liberia/bar)
@@ -3507,28 +3478,28 @@
 /obj/effect/floor_decal/spline/fancy/wood{
 	dir = 4
 	},
-/obj/structure/chair/wood/walnut{
+/obj/structure/bed/chair/wood/walnut{
 	dir = 8
 	},
 /turf/floor/carpet,
 /area/liberia/bar)
 "gi" = (
-/turf/floor/laminate/ebony,
+/turf/floor/wood/ebony,
 /area/liberia/bar)
 "gj" = (
-/obj/structure/chair/wood/walnut,
+/obj/structure/bed/chair/wood/walnut,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/abstract/submap_landmark/spawnpoint/liberia,
-/turf/floor/laminate/ebony,
+/turf/floor/wood/ebony,
 /area/liberia/bar)
 "gk" = (
 /obj/machinery/door/window/westright,
-/turf/floor/laminate/ebony,
+/turf/floor/wood/ebony,
 /area/liberia/bar)
 "gl" = (
-/obj/structure/table/laminate,
+/obj/structure/table/woodentable/walnut,
 /obj/item/box/glasses/pint,
-/turf/floor/laminate/ebony,
+/turf/floor/wood/ebony,
 /area/liberia/bar)
 "gm" = (
 /obj/structure/extinguisher_cabinet{
@@ -3541,8 +3512,8 @@
 	},
 /obj/effect/floor_decal/corner/green,
 /obj/effect/floor_decal/industrial/outline/yellow,
-/obj/item/clothing/head/helmet/space/void,
-/obj/item/clothing/suit/space/void,
+/obj/item/clothing/head/helmet/space/void/yinglet/merchant,
+/obj/item/clothing/suit/space/void/yinglet/merchant,
 /turf/floor/tiled,
 /area/liberia/hallway)
 "gn" = (
@@ -3567,7 +3538,7 @@
 /obj/effect/floor_decal/borderfloor/corner2{
 	dir = 8
 	},
-/obj/machinery/apc/liberia{
+/obj/machinery/power/apc/liberia{
 	dir = 8;
 	name = "west bump";
 	pixel_x = -24
@@ -3576,7 +3547,7 @@
 /turf/floor/tiled/monotile,
 /area/liberia/officeroom)
 "gp" = (
-/obj/structure/chair/office/dark{
+/obj/structure/bed/chair/office/dark{
 	dir = 8
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
@@ -3628,7 +3599,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/fuel{
 	dir = 6
 	},
-/turf/floor/laminate/ebony,
+/turf/floor/wood/ebony,
 /area/liberia/bar)
 "gv" = (
 /obj/machinery/atmospherics/pipe/manifold/hidden/scrubbers,
@@ -3642,7 +3613,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/fuel{
 	dir = 4
 	},
-/turf/floor/laminate/ebony,
+/turf/floor/wood/ebony,
 /area/liberia/bar)
 "gw" = (
 /obj/machinery/atmospherics/pipe/manifold/hidden/scrubbers{
@@ -3661,10 +3632,10 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/fuel{
 	dir = 4
 	},
-/turf/floor/laminate/ebony,
+/turf/floor/wood/ebony,
 /area/liberia/bar)
 "gx" = (
-/obj/structure/table/laminate,
+/obj/structure/table/woodentable/walnut,
 /obj/structure/window/reinforced{
 	dir = 8
 	},
@@ -3677,10 +3648,10 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/fuel{
 	dir = 4
 	},
-/turf/floor/laminate/ebony,
+/turf/floor/wood/ebony,
 /area/liberia/bar)
 "gy" = (
-/obj/structure/table/laminate,
+/obj/structure/table/woodentable/walnut,
 /obj/item/ashtray/glass,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 4
@@ -3692,11 +3663,11 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/fuel{
 	dir = 4
 	},
-/turf/floor/laminate/ebony,
+/turf/floor/wood/ebony,
 /area/liberia/bar)
 "gz" = (
-/obj/structure/table/laminate,
-/obj/item/chems/rag,
+/obj/structure/table/woodentable/walnut,
+/obj/item/chems/glass/rag,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 4
 	},
@@ -3709,7 +3680,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/fuel{
 	dir = 4
 	},
-/turf/floor/laminate/ebony,
+/turf/floor/wood/ebony,
 /area/liberia/bar)
 "gA" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
@@ -3755,14 +3726,14 @@
 	dir = 1
 	},
 /obj/effect/floor_decal/industrial/outline/yellow,
-/obj/item/clothing/head/helmet/space/void,
-/obj/item/clothing/suit/space/void,
+/obj/item/clothing/head/helmet/space/void/yinglet/merchant,
+/obj/item/clothing/suit/space/void/yinglet/merchant,
 /turf/floor/tiled,
 /area/liberia/hallway)
 "gE" = (
 /obj/structure/table,
 /obj/item/towel/random,
-/obj/machinery/apc/liberia{
+/obj/machinery/power/apc/liberia{
 	dir = 8;
 	name = "west bump";
 	pixel_x = -24
@@ -3876,7 +3847,7 @@
 /obj/machinery/atmospherics/unary/vent_scrubber/on{
 	dir = 4
 	},
-/turf/floor/laminate/ebony,
+/turf/floor/wood/ebony,
 /area/liberia/captain)
 "gN" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
@@ -3885,13 +3856,13 @@
 /obj/machinery/light_switch{
 	pixel_y = 24
 	},
-/turf/floor/laminate/ebony,
+/turf/floor/wood/ebony,
 /area/liberia/captain)
 "gO" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 4
 	},
-/obj/machinery/apc/liberia{
+/obj/machinery/power/apc/liberia{
 	dir = 1;
 	name = "north bump";
 	pixel_y = 24
@@ -3899,7 +3870,7 @@
 /obj/structure/cable/blue{
 	icon_state = "0-4"
 	},
-/turf/floor/laminate/ebony,
+/turf/floor/wood/ebony,
 /area/liberia/captain)
 "gP" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
@@ -3917,7 +3888,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/fuel{
 	dir = 6
 	},
-/turf/floor/laminate/ebony,
+/turf/floor/wood/ebony,
 /area/liberia/captain)
 "gQ" = (
 /obj/machinery/door/airlock{
@@ -3942,7 +3913,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/fuel{
 	dir = 4
 	},
-/turf/floor/laminate/ebony,
+/turf/floor/wood/ebony,
 /area/liberia/captain)
 "gR" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
@@ -3955,7 +3926,7 @@
 	icon_state = "4-8"
 	},
 /obj/structure/disposalpipe/segment,
-/turf/floor/laminate/walnut,
+/turf/floor/wood/walnut,
 /area/liberia/library)
 "gS" = (
 /obj/machinery/atmospherics/pipe/manifold4w/hidden/supply,
@@ -3971,7 +3942,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/fuel{
 	dir = 4
 	},
-/turf/floor/laminate/walnut,
+/turf/floor/wood/walnut,
 /area/liberia/bar)
 "gT" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
@@ -3986,7 +3957,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/fuel{
 	dir = 4
 	},
-/turf/floor/laminate/walnut,
+/turf/floor/wood/walnut,
 /area/liberia/bar)
 "gU" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
@@ -4002,7 +3973,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/fuel{
 	dir = 9
 	},
-/turf/floor/laminate/walnut,
+/turf/floor/wood/walnut,
 /area/liberia/bar)
 "gW" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
@@ -4010,7 +3981,7 @@
 /obj/structure/cable/blue{
 	icon_state = "1-2"
 	},
-/turf/floor/laminate/walnut,
+/turf/floor/wood/walnut,
 /area/liberia/bar)
 "gX" = (
 /obj/item/stool/padded,
@@ -4018,20 +3989,20 @@
 	dir = 10
 	},
 /obj/abstract/submap_landmark/spawnpoint/liberia,
-/turf/floor/laminate/ebony,
+/turf/floor/wood/ebony,
 /area/liberia/bar)
 "gY" = (
 /obj/item/stool/padded,
 /obj/effect/floor_decal/spline/plain/brown,
 /obj/abstract/submap_landmark/spawnpoint/liberia,
-/turf/floor/laminate/ebony,
+/turf/floor/wood/ebony,
 /area/liberia/bar)
 "gZ" = (
 /obj/item/stool/padded,
 /obj/structure/disposalpipe/segment,
 /obj/effect/floor_decal/spline/plain/brown,
 /obj/abstract/submap_landmark/spawnpoint/liberia,
-/turf/floor/laminate/ebony,
+/turf/floor/wood/ebony,
 /area/liberia/bar)
 "ha" = (
 /obj/machinery/door/airlock/glass{
@@ -4041,7 +4012,7 @@
 /obj/structure/cable/blue{
 	icon_state = "1-2"
 	},
-/turf/floor/laminate/walnut,
+/turf/floor/wood/walnut,
 /area/liberia/bar)
 "hb" = (
 /obj/machinery/light/small{
@@ -4094,14 +4065,14 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/fuel{
 	dir = 4
 	},
-/turf/floor/laminate/ebony,
+/turf/floor/wood/ebony,
 /area/liberia/captain)
 "hh" = (
 /obj/effect/floor_decal/spline/plain/brown,
 /obj/machinery/atmospherics/pipe/simple/hidden/fuel{
 	dir = 4
 	},
-/turf/floor/laminate/ebony,
+/turf/floor/wood/ebony,
 /area/liberia/captain)
 "hi" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
@@ -4112,7 +4083,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/fuel{
 	dir = 9
 	},
-/turf/floor/laminate/ebony,
+/turf/floor/wood/ebony,
 /area/liberia/captain)
 "hj" = (
 /obj/machinery/door/airlock{
@@ -4125,18 +4096,18 @@
 /obj/structure/cable/blue{
 	icon_state = "1-2"
 	},
-/turf/floor/laminate/walnut,
+/turf/floor/wood/walnut,
 /area/liberia/personellroom2)
 "hk" = (
 /obj/machinery/media/jukebox/old,
-/turf/floor/laminate/walnut,
+/turf/floor/wood/walnut,
 /area/liberia/bar)
 "hl" = (
 /obj/structure/disposalpipe/segment,
 /obj/structure/cable/blue{
 	icon_state = "4-8"
 	},
-/turf/floor/laminate/walnut,
+/turf/floor/wood/walnut,
 /area/liberia/bar)
 "hm" = (
 /obj/structure/window/reinforced{
@@ -4176,7 +4147,7 @@
 /turf/floor/carpet/red,
 /area/liberia/captain)
 "hq" = (
-/obj/structure/chair/office/dark{
+/obj/structure/bed/chair/office/dark{
 	dir = 8
 	},
 /turf/floor/carpet/red,
@@ -4186,7 +4157,7 @@
 /obj/effect/floor_decal/spline/fancy/wood{
 	dir = 9
 	},
-/obj/machinery/apc/liberia{
+/obj/machinery/power/apc/liberia{
 	dir = 1;
 	name = "north bump";
 	pixel_y = 24
@@ -4213,7 +4184,7 @@
 	},
 /obj/structure/table/reinforced,
 /obj/item/clothing/suit/chef/classic,
-/obj/item/rollingpin,
+/obj/item/kitchen/rollingpin,
 /obj/item/knife/kitchen,
 /turf/floor/tiled/freezer,
 /area/liberia/bar)
@@ -4242,43 +4213,43 @@
 /obj/structure/disposalpipe/trunk{
 	dir = 1
 	},
-/turf/floor/laminate/walnut,
+/turf/floor/wood/walnut,
 /area/liberia/bar)
 "hz" = (
 /obj/machinery/vending/cigarette{
 	dir = 1;
 	products = list(/obj/item/box/fancy/cigarettes=10,/obj/item/box/matches=10,/obj/item/flame/fuelled/lighter/zippo=4,/obj/item/clothing/mask/smokable/cigarette/cigar/havana=2)
 	},
-/turf/floor/laminate/walnut,
+/turf/floor/wood/walnut,
 /area/liberia/bar)
 "hA" = (
-/obj/structure/table/laminate,
+/obj/structure/table/woodentable/walnut,
 /obj/item/scanner/price,
 /obj/item/scanner/price,
 /obj/machinery/light/small,
 /obj/item/scanner/price,
-/turf/floor/laminate/walnut,
+/turf/floor/wood/walnut,
 /area/liberia/bar)
 "hB" = (
 /obj/machinery/pipelayer,
 /turf/floor/tiled/techfloor/grid,
 /area/liberia/engineeringreactor)
 "hC" = (
-/obj/structure/table/laminate,
+/obj/structure/table/woodentable/walnut,
 /obj/item/ashtray,
 /obj/item/box/matches,
 /obj/random/smokes,
 /turf/floor/carpet/red,
 /area/liberia/captain)
 "hD" = (
-/obj/structure/table/laminate,
+/obj/structure/table/woodentable/walnut,
 /mob/living/simple_animal/tindalos{
 	name = "Eddy"
 	},
 /turf/floor/carpet/red,
 /area/liberia/captain)
 "hE" = (
-/obj/structure/table/laminate,
+/obj/structure/table/woodentable/walnut,
 /obj/item/flashlight/lamp/green,
 /turf/floor/carpet/red,
 /area/liberia/captain)
@@ -4315,7 +4286,7 @@
 /turf/floor/carpet,
 /area/liberia/personellroom2)
 "hI" = (
-/obj/structure/table/laminate,
+/obj/structure/table/woodentable/walnut,
 /obj/item/flashlight/lamp/green,
 /obj/machinery/atmospherics/unary/vent_scrubber/on{
 	dir = 8
@@ -4370,7 +4341,7 @@
 /turf/floor/tiled/techfloor/grid,
 /area/liberia/merchantstorage)
 "hN" = (
-/obj/structure/table/laminate,
+/obj/structure/table/woodentable/walnut,
 /obj/random/action_figure,
 /obj/machinery/atmospherics/unary/vent_pump/on{
 	dir = 4
@@ -4693,13 +4664,13 @@
 /obj/effect/floor_decal/techfloor{
 	dir = 8
 	},
-/obj/effect/floor_decal/techfloor{
-	dir = 4
-	},
 /obj/structure/cable/blue{
 	icon_state = "1-2"
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden,
+/obj/effect/floor_decal/techfloor{
+	dir = 4
+	},
 /turf/floor/tiled/techfloor,
 /area/liberia/dockinghall)
 "iG" = (
@@ -4776,7 +4747,7 @@
 /turf/floor/tiled/dark/monotile,
 /area/liberia/bridge)
 "iN" = (
-/obj/structure/chair/comfy/blue{
+/obj/structure/bed/chair/comfy/blue{
 	dir = 4
 	},
 /obj/effect/floor_decal/corner/blue/mono,
@@ -5160,18 +5131,18 @@
 /obj/machinery/alarm/liberia{
 	pixel_y = 24
 	},
-/obj/structure/chair/office/comfy/beige,
+/obj/structure/bed/chair/office/comfy/beige,
 /turf/floor/carpet,
 /area/liberia/library)
 "jM" = (
 /obj/machinery/light/small{
 	dir = 1
 	},
-/turf/floor/laminate/walnut,
+/turf/floor/wood/walnut,
 /area/liberia/library)
 "jO" = (
 /obj/structure/bookcase/skill_books/random,
-/turf/floor/laminate/walnut,
+/turf/floor/wood/walnut,
 /area/liberia/library)
 "jP" = (
 /obj/effect/wallframe_spawn/reinforced,
@@ -5188,7 +5159,7 @@
 /turf/floor/tiled/monotile,
 /area/liberia/officeroom)
 "jR" = (
-/obj/structure/chair/wood/walnut,
+/obj/structure/bed/chair/wood/walnut,
 /obj/effect/floor_decal/spline/fancy/wood{
 	dir = 8
 	},
@@ -5204,7 +5175,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 5
 	},
-/obj/machinery/apc/liberia{
+/obj/machinery/power/apc/liberia{
 	dir = 8;
 	name = "west bump";
 	pixel_x = -24
@@ -5214,11 +5185,11 @@
 /turf/floor/tiled/dark,
 /area/liberia/bridge)
 "jU" = (
-/obj/structure/chair/wood/walnut,
+/obj/structure/bed/chair/wood/walnut,
 /obj/effect/floor_decal/spline/fancy/wood{
 	dir = 4
 	},
-/obj/machinery/apc/liberia{
+/obj/machinery/power/apc/liberia{
 	dir = 4;
 	name = "east bump";
 	pixel_x = 24
@@ -5239,13 +5210,13 @@
 /turf/floor/tiled/techfloor/grid,
 /area/liberia/merchantstorage)
 "jW" = (
-/obj/structure/chair/office/comfy/beige{
+/obj/structure/bed/chair/office/comfy/beige{
 	dir = 4
 	},
 /turf/floor/carpet,
 /area/liberia/library)
 "jX" = (
-/obj/structure/table/laminate,
+/obj/structure/table/woodentable/walnut,
 /obj/item/flashlight/lamp/lava/orange,
 /obj/effect/floor_decal/spline/fancy/wood{
 	dir = 4
@@ -5253,7 +5224,7 @@
 /turf/floor/carpet,
 /area/liberia/library)
 "jY" = (
-/obj/structure/table/laminate,
+/obj/structure/table/woodentable/walnut,
 /obj/structure/flora/pottedplant/deskleaf{
 	pixel_x = -5;
 	pixel_y = 2
@@ -5289,7 +5260,7 @@
 /turf/floor/carpet/magenta,
 /area/liberia/guestroom2)
 "ka" = (
-/obj/structure/table/laminate,
+/obj/structure/table/woodentable/walnut,
 /obj/structure/flora/pottedplant/smallcactus{
 	pixel_x = -5;
 	pixel_y = 9
@@ -5307,13 +5278,13 @@
 /area/liberia/guestroom2)
 "kb" = (
 /obj/effect/floor_decal/spline/fancy/wood,
-/obj/structure/chair/office/comfy/beige{
+/obj/structure/bed/chair/office/comfy/beige{
 	dir = 4
 	},
 /turf/floor/carpet,
 /area/liberia/library)
 "kc" = (
-/obj/structure/table/laminate,
+/obj/structure/table/woodentable/walnut,
 /obj/item/box/fancy/donut,
 /obj/effect/floor_decal/spline/fancy/wood{
 	dir = 6
@@ -5352,7 +5323,7 @@
 /obj/structure/disposalpipe/segment/bent{
 	dir = 4
 	},
-/turf/floor/laminate/walnut,
+/turf/floor/wood/walnut,
 /area/liberia/library)
 "ki" = (
 /obj/machinery/newscaster{
@@ -5365,7 +5336,7 @@
 /obj/structure/disposalpipe/segment/bent{
 	dir = 8
 	},
-/turf/floor/laminate/walnut,
+/turf/floor/wood/walnut,
 /area/liberia/library)
 "kk" = (
 /obj/effect/floor_decal/techfloor{
@@ -5475,7 +5446,7 @@
 /turf/floor/carpet,
 /area/liberia/library)
 "kq" = (
-/obj/structure/chair/office/dark{
+/obj/structure/bed/chair/office/dark{
 	dir = 4
 	},
 /obj/effect/floor_decal/spline/fancy/wood{
@@ -5488,7 +5459,7 @@
 /turf/floor/carpet,
 /area/liberia/library)
 "kr" = (
-/obj/structure/table/laminate,
+/obj/structure/table/woodentable/walnut,
 /obj/item/modular_computer/laptop/preset/custom_loadout/standard{
 	dir = 8
 	},
@@ -5536,9 +5507,9 @@
 /turf/floor/carpet,
 /area/liberia/library)
 "ky" = (
-/obj/structure/table/laminate,
+/obj/structure/table/woodentable/walnut,
 /obj/effect/floor_decal/spline/fancy/wood,
-/obj/machinery/apc/liberia{
+/obj/machinery/power/apc/liberia{
 	name = "south bump";
 	pixel_y = -24
 	},
@@ -5546,7 +5517,7 @@
 /turf/floor/carpet,
 /area/liberia/library)
 "kz" = (
-/obj/structure/table/laminate,
+/obj/structure/table/woodentable/walnut,
 /obj/item/paper_bin,
 /obj/item/pen,
 /obj/machinery/light/small{
@@ -5841,8 +5812,8 @@
 	},
 /obj/machinery/airlock_sensor{
 	id_tag = "merchant_station_sensor";
-	pixel_x = -28;
-	pixel_y = -10
+	pixel_y = -19;
+	dir = 1
 	},
 /obj/effect/decal/cleanable/dirt/visible,
 /obj/structure/catwalk,
@@ -5875,14 +5846,15 @@
 /obj/machinery/atmospherics/pipe/simple/hidden{
 	dir = 4
 	},
+/obj/structure/cable/blue{
+	icon_state = "4-8"
+	},
 /obj/machinery/button/access/interior{
 	id_tag = "mule_port_dock";
 	name = "interior access button";
-	pixel_x = -1;
-	pixel_y = 22
-	},
-/obj/structure/cable/blue{
-	icon_state = "4-8"
+	pixel_x = 8;
+	pixel_y = 30;
+	dir = 4
 	},
 /turf/floor/tiled/techfloor,
 /area/liberia/dockinghall)
@@ -6062,7 +6034,7 @@
 	dir = 4
 	},
 /obj/machinery/atmospherics/unary/vent_pump/on,
-/obj/machinery/apc/liberia{
+/obj/machinery/power/apc/liberia{
 	dir = 4;
 	name = "east bump";
 	pixel_x = 24
@@ -6102,7 +6074,7 @@
 /turf/floor/carpet/green,
 /area/liberia/guestroom1)
 "lB" = (
-/turf/floor/laminate/walnut,
+/turf/floor/wood/walnut,
 /area/liberia/library)
 "lC" = (
 /obj/effect/floor_decal/corner_techfloor_grid{
@@ -6192,7 +6164,7 @@
 /obj/structure/cable/blue{
 	icon_state = "4-8"
 	},
-/turf/floor/laminate/walnut,
+/turf/floor/wood/walnut,
 /area/liberia/bar)
 "mu" = (
 /obj/effect/floor_decal/techfloor{
@@ -6262,7 +6234,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/fuel{
 	dir = 4
 	},
-/turf/floor/laminate/walnut,
+/turf/floor/wood/walnut,
 /area/liberia/bar)
 "ns" = (
 /obj/structure/cable/blue{
@@ -6270,6 +6242,14 @@
 	},
 /turf/floor/tiled,
 /area/liberia/traidingroom)
+"nB" = (
+/obj/effect/paint/silver,
+/obj/effect/paint_stripe/yellow,
+/obj/machinery/atmospherics/pipe/simple/hidden{
+	dir = 6
+	},
+/turf/wall/r_titanium,
+/area/liberia/mule)
 "nD" = (
 /obj/effect/floor_decal/borderfloor{
 	dir = 5
@@ -6288,7 +6268,7 @@
 /turf/floor/tiled/steel_grid,
 /area/liberia/atmos)
 "nH" = (
-/obj/structure/chair/wood/walnut,
+/obj/structure/bed/chair/wood/walnut,
 /obj/abstract/submap_landmark/spawnpoint/liberia,
 /turf/floor/tiled,
 /area/liberia/hallway)
@@ -6305,7 +6285,7 @@
 /obj/structure/disposalpipe/segment{
 	dir = 4
 	},
-/turf/floor/laminate/walnut,
+/turf/floor/wood/walnut,
 /area/liberia/library)
 "op" = (
 /obj/structure/railing/mapped,
@@ -6315,7 +6295,7 @@
 /turf/floor/tiled/techfloor/grid,
 /area/liberia/merchantstorage)
 "os" = (
-/obj/structure/table/laminate,
+/obj/structure/table/woodentable/walnut,
 /obj/effect/floor_decal/spline/fancy/wood,
 /turf/floor/carpet/red,
 /area/liberia/traidingroom)
@@ -6485,7 +6465,7 @@
 /turf/floor/tiled/techfloor,
 /area/liberia/cryo)
 "pZ" = (
-/obj/structure/table/laminate,
+/obj/structure/table/woodentable/walnut,
 /obj/machinery/fabricator/micro/bartender{
 	pixel_x = 4
 	},
@@ -6500,9 +6480,8 @@
 	req_access = newlist()
 	},
 /obj/effect/floor_decal/industrial/outline/yellow,
-/obj/machinery/atm{
-	pixel_y = -30
-	},
+/obj/effect/decal/cleanable/blood/gibs/robot,
+/obj/random/accessory,
 /turf/floor/tiled/steel_grid,
 /area/liberia/mule)
 "qg" = (
@@ -6627,7 +6606,7 @@
 /turf/floor/plating,
 /area/liberia/hallway)
 "rx" = (
-/obj/machinery/apc/liberia{
+/obj/machinery/power/apc/liberia{
 	dir = 8;
 	name = "west bump";
 	pixel_x = -24
@@ -6659,8 +6638,8 @@
 	dir = 8
 	},
 /obj/effect/floor_decal/industrial/outline/yellow,
-/obj/item/clothing/head/helmet/space/void,
-/obj/item/clothing/suit/space/void,
+/obj/item/clothing/head/helmet/space/void/yinglet/merchant,
+/obj/item/clothing/suit/space/void/yinglet/merchant,
 /turf/floor/tiled/monotile,
 /area/liberia/hallway)
 "rZ" = (
@@ -6736,7 +6715,7 @@
 /obj/effect/floor_decal/techfloor{
 	dir = 4
 	},
-/obj/machinery/apc/liberia{
+/obj/machinery/power/apc/liberia{
 	dir = 1;
 	name = "north bump";
 	pixel_y = 24
@@ -6808,7 +6787,7 @@
 /obj/structure/disposalpipe/trunk{
 	dir = 1
 	},
-/turf/floor/laminate/walnut,
+/turf/floor/wood/walnut,
 /area/liberia/library)
 "sY" = (
 /obj/item/stack/material/panel/mapped/plastic/ten{
@@ -6822,7 +6801,7 @@
 	pixel_x = 4;
 	pixel_y = -4
 	},
-/obj/structure/table/laminate,
+/obj/structure/table/woodentable/walnut,
 /obj/effect/floor_decal/spline/fancy/wood{
 	dir = 6
 	},
@@ -6955,7 +6934,7 @@
 /obj/structure/cable/blue{
 	icon_state = "1-2"
 	},
-/turf/floor/laminate/ebony,
+/turf/floor/wood/ebony,
 /area/liberia/bar)
 "wq" = (
 /obj/machinery/door/airlock/external{
@@ -7075,6 +7054,14 @@
 	},
 /turf/floor/tiled,
 /area/liberia/hallway)
+"yo" = (
+/obj/machinery/atmospherics/unary/vent_pump/high_volume/external_air{
+	id_tag = "mule_port_shuttle_dock_pump_out_external"
+	},
+/obj/effect/floor_decal/industrial/warning/full,
+/obj/structure/catwalk,
+/turf/floor/plating/airless,
+/area/liberia/mule)
 "yp" = (
 /obj/structure/cable/blue{
 	icon_state = "4-8"
@@ -7082,7 +7069,7 @@
 /obj/machinery/light_switch{
 	pixel_y = 24
 	},
-/turf/floor/laminate/walnut,
+/turf/floor/wood/walnut,
 /area/liberia/bar)
 "yC" = (
 /obj/effect/floor_decal/techfloor{
@@ -7183,7 +7170,7 @@
 /turf/wall/r_wall/prepainted,
 /area/liberia/captain)
 "Af" = (
-/obj/structure/table/laminate,
+/obj/structure/table/woodentable/walnut,
 /obj/effect/floor_decal/borderfloor{
 	dir = 10
 	},
@@ -7287,7 +7274,7 @@
 /turf/floor/tiled/steel_grid,
 /area/liberia/atmos)
 "BH" = (
-/turf/floor/laminate/walnut,
+/turf/floor/wood/walnut,
 /area/liberia/bar)
 "BJ" = (
 /turf/wall/prepainted,
@@ -7312,7 +7299,7 @@
 	dir = 8;
 	pixel_x = 24
 	},
-/turf/floor/laminate/walnut,
+/turf/floor/wood/walnut,
 /area/liberia/library)
 "DI" = (
 /turf/wall/prepainted,
@@ -7399,7 +7386,7 @@
 /obj/machinery/atmospherics/unary/vent_pump/on{
 	dir = 4
 	},
-/obj/machinery/apc/liberia{
+/obj/machinery/power/apc/liberia{
 	dir = 8;
 	name = "west bump";
 	pixel_x = -24
@@ -7533,7 +7520,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/structure/disposalpipe/segment,
 /obj/effect/catwalk_plated,
-/obj/machinery/apc/liberia{
+/obj/machinery/power/apc/liberia{
 	dir = 4;
 	name = "east bump";
 	pixel_x = 24
@@ -7561,7 +7548,7 @@
 /obj/structure/janitorialcart,
 /obj/item/mop,
 /obj/effect/floor_decal/industrial/outline/yellow,
-/obj/machinery/apc/liberia{
+/obj/machinery/power/apc/liberia{
 	dir = 1;
 	name = "north bump";
 	pixel_y = 24
@@ -7589,7 +7576,7 @@
 /obj/item/stack/material/ingot/mapped/copper/fifty,
 /obj/effect/floor_decal/industrial/outline/yellow,
 /obj/machinery/light/small,
-/obj/machinery/apc/liberia{
+/obj/machinery/power/apc/liberia{
 	name = "south bump";
 	pixel_y = -24
 	},
@@ -7622,7 +7609,7 @@
 /obj/structure/cable/blue{
 	icon_state = "1-8"
 	},
-/turf/floor/laminate/walnut,
+/turf/floor/wood/walnut,
 /area/liberia/bar)
 "Hv" = (
 /turf/wall/prepainted,
@@ -7734,7 +7721,7 @@
 /turf/wall/prepainted,
 /area/liberia/bar)
 "Ja" = (
-/obj/structure/chair/wood/walnut,
+/obj/structure/bed/chair/wood/walnut,
 /obj/effect/floor_decal/borderfloor{
 	dir = 8
 	},
@@ -7784,7 +7771,7 @@
 /turf/floor/tiled,
 /area/liberia/hallway)
 "JS" = (
-/obj/machinery/apc/liberia{
+/obj/machinery/power/apc/liberia{
 	dir = 8;
 	name = "west bump";
 	pixel_x = -24
@@ -7795,7 +7782,7 @@
 /obj/effect/floor_decal/spline/fancy/wood{
 	dir = 8
 	},
-/obj/structure/table/laminate,
+/obj/structure/table/woodentable/walnut,
 /turf/floor/carpet/blue,
 /area/liberia/personellroom1)
 "Kh" = (
@@ -7906,7 +7893,7 @@
 /turf/wall/r_wall/prepainted,
 /area/liberia/officeroom)
 "Ml" = (
-/obj/structure/table/laminate,
+/obj/structure/table/woodentable/walnut,
 /obj/item/ashtray/glass,
 /obj/effect/floor_decal/borderfloor{
 	dir = 6
@@ -7990,7 +7977,7 @@
 /obj/structure/cable/blue{
 	icon_state = "2-4"
 	},
-/turf/floor/laminate/walnut,
+/turf/floor/wood/walnut,
 /area/liberia/library)
 "Od" = (
 /turf/wall/prepainted,
@@ -8121,7 +8108,7 @@
 /area/liberia/engineeringstorage)
 "QA" = (
 /obj/effect/floor_decal/techfloor,
-/obj/machinery/apc/liberia{
+/obj/machinery/power/apc/liberia{
 	name = "south bump";
 	pixel_y = -24
 	},
@@ -8154,7 +8141,7 @@
 /turf/floor/tiled/techfloor,
 /area/liberia/merchantstorage)
 "QK" = (
-/obj/structure/table/laminate,
+/obj/structure/table/woodentable/walnut,
 /obj/effect/floor_decal/borderfloor,
 /obj/effect/floor_decal/corner/green{
 	dir = 5
@@ -8198,8 +8185,16 @@
 /area/liberia/merchantstorage)
 "RO" = (
 /obj/machinery/atmospherics/unary/vent_pump/on,
-/turf/floor/laminate/walnut,
+/turf/floor/wood/walnut,
 /area/liberia/library)
+"RP" = (
+/obj/effect/paint/silver,
+/obj/effect/paint_stripe/yellow,
+/obj/machinery/atmospherics/pipe/manifold/hidden{
+	dir = 4
+	},
+/turf/wall/r_titanium,
+/area/liberia/mule)
 "Sa" = (
 /turf/wall/prepainted,
 /area/liberia/cryo)
@@ -8284,7 +8279,7 @@
 /obj/structure/disposalpipe/segment/bent{
 	dir = 4
 	},
-/turf/floor/laminate/walnut,
+/turf/floor/wood/walnut,
 /area/liberia/library)
 "Tz" = (
 /obj/machinery/door/airlock,
@@ -8359,7 +8354,7 @@
 /obj/structure/cable/blue{
 	icon_state = "1-2"
 	},
-/turf/floor/laminate/walnut,
+/turf/floor/wood/walnut,
 /area/liberia/library)
 "Uh" = (
 /turf/wall/r_wall/prepainted,
@@ -8455,7 +8450,7 @@
 /obj/structure/cable/blue{
 	icon_state = "4-8"
 	},
-/turf/floor/laminate/walnut,
+/turf/floor/wood/walnut,
 /area/liberia/library)
 "Wn" = (
 /obj/effect/floor_decal/borderfloor{
@@ -8565,7 +8560,7 @@
 /obj/effect/floor_decal/spline/fancy/wood{
 	dir = 10
 	},
-/obj/structure/table/laminate,
+/obj/structure/table/woodentable/walnut,
 /obj/item/flashlight/lamp/green,
 /turf/floor/carpet/blue,
 /area/liberia/personellroom1)
@@ -25948,7 +25943,7 @@ aa
 aa
 aa
 bq
-ex
+nB
 bZ
 cz
 di
@@ -26149,8 +26144,8 @@ aa
 aa
 aa
 aa
-aa
-ex
+yo
+RP
 ca
 cA
 dl

@@ -1,8 +1,9 @@
 /decl/trait/build_references()
 	. = ..()
 	LAZYINITLIST(blocked_species)
-	blocked_species |= /decl/species/mantid::uid
-	blocked_species |= /decl/species/mantid/gyne::uid
+	blocked_species |= SPECIES_MANTID_ALATE
+	blocked_species |= SPECIES_MANTID_GYNE
+	blocked_species |= SPECIES_MANTID_NYMPH
 
 /decl/trait/ascent
 	abstract_type = /decl/trait/ascent
@@ -11,8 +12,9 @@
 	. = ..()
 	blocked_species = null
 	permitted_species = list(
-		/decl/species/mantid::uid,
-		/decl/species/mantid/gyne::uid
+		SPECIES_MANTID_ALATE,
+		SPECIES_MANTID_GYNE,
+		SPECIES_MANTID_NYMPH
 	)
 
 // Modifies the exosuit that you spawn with.

@@ -1,11 +1,12 @@
-MANTIDIFY(/obj/structure/chair/padded/purple, "mantid nest", "resting place") // sets up name, description and color
+MANTIDIFY(/obj/structure/bed/chair/padded/purple, "mantid nest", "resting place")
 
-/obj/structure/chair/padded/purple/ascent // sets up icon and offsets
-	icon = 'mods/species/ascent/icons/furniture/chair_nest.dmi'
+/obj/structure/bed/chair/padded/purple/ascent
+	icon_state = "nest_chair"
+	pixel_z = 0
 
-/obj/structure/chair/padded/purple/ascent/gyne
+/obj/structure/bed/chair/padded/purple/ascent/gyne
 	name = "mantid throne"
-	icon = 'mods/species/ascent/icons/furniture/chair_nest_large.dmi'
+	icon_state = "nest_chair_large"
 
 /obj/structure/ascent_spawn
 	name = "mantid cryotank"

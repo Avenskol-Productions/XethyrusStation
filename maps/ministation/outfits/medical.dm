@@ -7,6 +7,7 @@
 	pda_slot = slot_l_store_str
 	r_pocket = /obj/item/chems/hypospray/vial
 	hands = list(/obj/item/firstaid/adv)
+	suit = /obj/item/clothing/suit/jacket/redcoat/officer
 	id_type = /obj/item/card/id/ministation/doctor
 
 /decl/outfit/job/ministation/doctor
@@ -19,6 +20,8 @@
 	hands = list(/obj/item/firstaid/adv)
 	r_pocket = /obj/item/flashlight/pen
 	id_type = /obj/item/card/id/ministation/doctor
+	suit = /obj/item/clothing/suit/jacket/redcoat/officiated
+	yinglet_suit_officiated = TRUE
 
 /decl/outfit/job/ministation/doctor/Initialize()
 	. = ..()

@@ -527,7 +527,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 4
 	},
-/obj/machinery/apc{
+/obj/machinery/power/apc{
 	dir = 1;
 	name = "_North APC";
 	pixel_y = 24
@@ -562,6 +562,7 @@
 /obj/machinery/door/airlock{
 	dir = 8
 	},
+/obj/effect/decal/cleanable/dirt/visible,
 /obj/effect/decal/cleanable/dirt/visible,
 /turf/floor/tiled/techfloor,
 /area/map_template/crashed_pod)
@@ -612,7 +613,7 @@
 /obj/item/tool/axe/hatchet,
 /obj/item/plantspray/pests,
 /obj/item/plantspray/weeds,
-/obj/item/plant_satchel,
+/obj/item/plants,
 /obj/item/chems/glass/bottle/eznutrient,
 /obj/item/seeds/wheatseed,
 /obj/effect/decal/cleanable/dirt/visible,
@@ -625,8 +626,8 @@
 /obj/structure/closet/crate{
 	dir = 8
 	},
-/obj/item/ore_satchel,
-/obj/item/ore_satchel,
+/obj/item/ore,
+/obj/item/ore,
 /obj/item/mop,
 /obj/item/flashlight/lantern,
 /obj/item/flashlight/lantern,
@@ -687,7 +688,7 @@
 	pixel_x = -24;
 	locked = 0
 	},
-/obj/structure/chair{
+/obj/structure/bed/chair{
 	dir = 1
 	},
 /obj/effect/decal/cleanable/dirt/visible,
@@ -947,10 +948,14 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /obj/machinery/door/airlock,
 /obj/effect/decal/cleanable/dirt/visible,
+/obj/effect/decal/cleanable/dirt/visible,
+/obj/effect/decal/cleanable/dirt/visible,
+/obj/effect/decal/cleanable/dirt/visible,
+/obj/effect/decal/cleanable/dirt/visible,
 /turf/floor/tiled/techfloor,
 /area/map_template/crashed_pod)
 "bC" = (
-/obj/structure/chair{
+/obj/structure/bed/chair{
 	dir = 8
 	},
 /obj/effect/decal/cleanable/dirt/visible,
@@ -987,13 +992,13 @@
 /turf/floor/tiled/techfloor,
 /area/map_template/crashed_pod)
 "bH" = (
-/obj/structure/chair/shuttle/black,
+/obj/structure/bed/chair/shuttle/black,
 /obj/abstract/submap_landmark/spawnpoint/crashed_pod_survivor,
 /obj/effect/decal/cleanable/dirt/visible,
 /turf/floor/tiled/dark,
 /area/map_template/crashed_pod)
 "bI" = (
-/obj/structure/chair/shuttle/black,
+/obj/structure/bed/chair/shuttle/black,
 /obj/structure/window/reinforced{
 	dir = 4
 	},
@@ -1107,15 +1112,16 @@
 /obj/item/clothing/jumpsuit/blackjumpshorts,
 /obj/item/clothing/jumpsuit/black,
 /obj/item/clothing/jumpsuit/black,
-/obj/item/clothing/shoes/sandal,
-/obj/item/clothing/shoes/sandal,
-/obj/item/clothing/jumpsuit/hazard,
-/obj/item/clothing/jumpsuit/hazard,
+/obj/item/clothing/head/yinglet/scout,
+/obj/item/clothing/shoes/sandal/yinglet,
+/obj/item/clothing/shoes/sandal/yinglet,
+/obj/item/clothing/jumpsuit/yinglet/hazard,
+/obj/item/clothing/jumpsuit/yinglet/hazard,
 /obj/effect/decal/cleanable/dirt/visible,
-/obj/item/clothing/suit/jacket/winter,
-/obj/item/clothing/suit/jacket/winter,
-/obj/item/clothing/head/winterhood,
-/obj/item/clothing/head/winterhood,
+/obj/item/clothing/suit/jacket/winter/yinglet,
+/obj/item/clothing/suit/jacket/winter/yinglet,
+/obj/item/clothing/head/winterhood/yinglet,
+/obj/item/clothing/head/winterhood/yinglet,
 /turf/floor/tiled/dark,
 /area/map_template/crashed_pod)
 "bV" = (
@@ -1138,7 +1144,7 @@
 /turf/floor/tiled/white,
 /area/map_template/crashed_pod)
 "bW" = (
-/obj/structure/chair/shuttle/black,
+/obj/structure/bed/chair/shuttle/black,
 /obj/structure/window/reinforced{
 	dir = 8
 	},
@@ -1195,7 +1201,7 @@
 /turf/floor/tiled/techfloor,
 /area/map_template/crashed_pod)
 "ca" = (
-/obj/structure/chair,
+/obj/structure/bed/chair,
 /obj/effect/decal/cleanable/dirt/visible,
 /turf/floor/tiled/dark,
 /area/map_template/crashed_pod)
@@ -1204,7 +1210,7 @@
 	dir = 1;
 	icon_state = "warning"
 	},
-/obj/effect/decal/cleanable/vomit/mapped,
+/obj/effect/decal/cleanable/vomit,
 /obj/effect/decal/cleanable/dirt/visible,
 /obj/effect/decal/cleanable/dirt{
 	dir = 9
@@ -1315,11 +1321,12 @@
 /area/map_template/crashed_pod)
 "Ta" = (
 /obj/effect/decal/cleanable/dirt/visible,
+/obj/effect/decal/cleanable/dirt/visible,
 /obj/structure/hygiene/sink{
 	dir = 8;
 	pixel_x = -13
 	},
-/obj/effect/decal/cleanable/vomit/mapped,
+/obj/effect/decal/cleanable/vomit,
 /turf/floor/tiled/techfloor,
 /area/map_template/crashed_pod)
 "Ut" = (

@@ -39,7 +39,7 @@
 		canremove = TRUE
 		update_icon()
 
-/obj/item/clothing/shoes/magboots/vox/get_examine_strings(mob/user, distance, infix, suffix)
+/obj/item/clothing/shoes/magboots/vox/examine(mob/user)
 	. = ..()
 	if (magpulse)
-		. += "It would be hard to take these off without relaxing your grip first."
+		to_chat(user, "It would be hard to take these off without relaxing your grip first.")//theoretically this message should only be seen by the wearer when the claws are equipped.

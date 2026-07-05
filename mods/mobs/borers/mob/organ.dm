@@ -38,4 +38,5 @@
 		B.leave_host()
 		B.ckey = last_owner.ckey
 
-	qdel(src)
+	spawn(0)
+		qdel(src)

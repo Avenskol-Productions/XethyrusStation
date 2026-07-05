@@ -106,8 +106,8 @@
 	area_flags = AREA_FLAG_RAD_SHIELDED | AREA_FLAG_MAINTENANCE
 	holomap_color = HOLOMAP_AREACOLOR_MAINTENANCE
 
-/area/ship/trade/disused
-	name = "\improper Underside - Disused"
+/area/ship/trade/enclave
+	name = "\improper Underside - Enclave"
 	icon_state = "yellow"
 	holomap_color = HOLOMAP_AREACOLOR_MAINTENANCE
 
@@ -227,7 +227,7 @@
 	icon_state = "centcom"
 
 /area/ship/trade/command/bridge
-	name = "\improper Bridge"
+	name = "\improper Tradeship Bridge"
 	icon_state = "bridge"
 	req_access = list(access_heads)
 
@@ -313,8 +313,8 @@
 		SSpersistence.elevator_fall_shifts = -1
 
 /area/turbolift/tradeship_enclave
-	name = "Disused Sublevel"
-	base_turf = /turf/floor/plating
+	name = "Enclave Sublevel"
+	base_turf = /turf/floor
 
 /area/turbolift/tradeship_cargo
 	name = "Lower Cargo Bay"

@@ -1,4 +1,5 @@
 /decl/special_role
+	valid_species = list(SPECIES_HUMAN, SPECIES_YINGLET)
 	initial_spawn_req = 1
 	initial_spawn_target = 1
 
@@ -45,7 +46,10 @@
 		"the tradehouse account documents"   = /obj/item/documents/tradehouse/account,
 		"the tradehouse personnel data"      = /obj/item/documents/tradehouse/personnel,
 		"the table-top spaceship model"      = /obj/item/toy/shipmodel,
-		"the AI intelliCard"                  = /obj/item/aicard,
+		"the AI inteliCard"                  = /obj/item/aicard,
 		"the nuclear authentication disk"    = /obj/item/disk/nuclear,
-		"the officer's sword"                = /obj/item/sword/replica/officersword
+		"a yinglet egg"                      = /obj/item/yinglet_egg,
+		"the officer's sword"                = /obj/item/sword/replica/officersword,
+		"a data disk filled with something foul that needs to be destroyed"			= /obj/item/card/data/disk
+
 	)
